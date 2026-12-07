@@ -453,6 +453,16 @@ their evidence runs, are in .agents/HISTORY.md.
    comes back with the mirror under `references/`, and the supplier's
    files need not enter `designs/`. The monitor's model stays a STEP file
    that is referenced.
+   Where that file is, told to him that day: `part.step` of
+   `aw2725q-monitor` in the shared clone, and the same bytes in his test
+   folder in Vault since 2026-11-17, which the reference route's pilot
+   needs left as it is. Recommended, not decided: the McMaster parts
+   checked in and the mirror refreshed first; the pair of the Windows
+   agent's page made by hand in the test folder, to see what the add-in
+   does with a STEP file at a check-in; then the file added to this
+   project's folder in Vault through the publication tool, on his word,
+   so that the project records it, and a part that holds it as a
+   reference model placed twice.
    **Later that day he did the first of it in Inventor**: he checked the
    root assembly out, moved some parts around, added one new part and
    checked it back into Vault. Which part, and what moved, is not known
