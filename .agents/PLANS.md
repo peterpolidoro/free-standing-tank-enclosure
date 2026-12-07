@@ -380,73 +380,91 @@ their evidence runs, are in .agents/HISTORY.md.
    manual is still the one of 2026-10-23.
 5. After the build: new parts written as code under `designs/`, manufactured
    and checked, then placed in Vault through `vault-cad-tools`.
-6. **The monitors' mount (Peter, 2026-11-16).** Two AW2725Q monitors are to
-   lie face-up, screens horizontal and parallel to the ground, under the fish
-   tanks, as displays and backlights. Peter wants to try monitor arms that
-   McMaster sells with STEP files: each aligned with the monitor's mounting
-   holes as a sub-assembly, the sub-assembly placed in the enclosure, and the
-   fit checked. He downloads the files; they stay outside the tracked tree
-   (the ignored `.cache/`) until an arm is chosen. Known so far:
-   - The frame is 1193.8 mm square outside and 1117.6 mm clear between its
-     posts and rails, which are 38.1 mm (1.5 inch) square. The two monitors
-     with their long edges side by side need about 610 by 712 mm; end to end
-     they need 1219 mm and do not fit. Horizontal rails run at 405 to 443 mm
-     above the frame's base on two opposite sides and at 725 to 763 mm on the
-     other two; they carry the two tank support frames, whose own rails are
-     25.4 mm.
-   - Two candidates, McMaster 5537T879 (one gas-spring link) and 4256N11
-     (two links), each with its catalogue drawing, pictures and STEP file in
-     the ignored `tmp/monitor-mounts/` (Peter, 2026-11-16). Studied that day;
-     pictures, the posed files, what was measured and the scripts are in
-     `tmp/monitor-mounts/study-2026-11-16/`. From the drawings: both are
-     listed for 12 to 24 inch monitors, and this monitor is 27 inch; neither
-     drawing gives a load rating; both bolt with two M8 screws to a rail 1.5
-     inch, 40 or 45 mm high or a multiple, so to the frame's 38.1 mm rails
-     and not to the tank support frames' 25.4 mm rails. From the STEP files,
-     14 and 34 solids, read with build123d:
-     - **The plate fits the monitor.** Both have the same plate, 111.6 mm
-       across, with the 75 and 100 mm patterns and holes of 5.0 and 5.3 mm.
-       Mated to the monitor model by the 100 mm pattern, the four holes lie
-       on the monitor's four within the kernel's precision, the plate rests
-       on the pads, and nothing else of either arm touches the monitor: the
-       plate goes into the recess. That rests on the recess as estimated
-       (about 123 mm), which is to be measured.
-     - **Face-up needs the tilt joint at a right angle.** Turned so in the
-       files, each arm overlaps itself slightly at the joint (the plate's hub
-       and the arm's head by under 1 cm3 in 5537T879, the clevis and the
-       knuckle by 1.7 cm3 in 4256N11), which the files as delivered do not.
-       So whether either reaches a full right angle is to be read from the
-       catalogue or tried.
-     - With the plate up and every other joint as delivered, measured from a
-       rail the flange is bolted to: 5537T879 puts the screen 399 mm above
-       the rail's centre line and the pattern's centre 318 mm from the rail's
-       face; 4256N11 puts them at 576 mm and 509 mm.
-     - **5537T879 on the two bottom side rails** (the ones along Y; the front
-       has none), one arm each, halfway along: nothing interferes with any of
-       the enclosure's 479 solids; each flange lies on its rail; the screens
-       are 418 mm above the frame's base, 71 mm under the lower tank's
-       platform; the monitors lie 136 mm apart, long edges parallel to the
-       rails, both under the tank. To bring them together or nearer the
-       platform the lift joint has to be posed, which was not done.
-     - 4256N11 from the same rails would hold the screen at 595 mm, above
-       the lower platform's underside at 489 mm, so its lift has to come down
-       by more than 106 mm; not posed. It reaches further than is needed.
-     - Under the upper tank no existing rail serves: an arm from below would
-       pass through the lower tank and its platform.
-   - In a scratch copy, two monitor models 5 mm under the lower tank's
-     platform interfere with nothing (`mechanical-cad/tools/fit_check.py`).
-     That height is a guess.
-   **Peter on 2026-11-16: he prefers 5537T879, and holds the mount until he
-   has spoken with the researcher.** Nothing more is done on it until then.
-   Not said: where exactly the monitors sit; the study's position (the bottom side rails, screens 71 mm
-   under the lower tank's platform, 136 mm apart) stands until he says
-   otherwise.
-   Open, for Peter: under which tank the monitors sit, how far under its
-   platform and how far apart; whether a rail may be added for them; each
-   arm's tilt range and load rating from the catalogue, against the
-   monitor's weight without its stand; whether a monitor larger than the
-   arms are listed for is acceptable. Then: the measurements of the
-   monitor's recess, and the arms posed at their lift joints.
+6. **The monitors' mount (Peter, 2026-11-16; his new plan, 2026-12-07).**
+   Two AW2725Q monitors are to lie face-up, screens horizontal and parallel
+   to the ground, as displays and backlights. The monitor arm (McMaster
+   5537T879) was tried: the monitors fit on it and it flexed too much, so
+   Peter gave it up on 2026-12-07. Its files and study are in the ignored
+   `tmp/monitor-mounts-prev/`, and what was found of the two arms is in
+   .agents/HISTORY.md. His plan of that day, the parts ordered: a 44 inch
+   rail (McMaster 47065T808, one) from left to right between the two frame
+   rails that run from front to back mid way up; a tee bracket (3136N152,
+   two) at each end of it; and two mounts (47065T915) that bolt to the back
+   of a monitor and to the side of a rail, each 11 inch from an end of the
+   new rail, the monitors' long sides from front to back.
+   - Placed that day as a study in the ignored
+     `tmp/monitor-mounts/study-2026-12-07/` (its README.md has the numbers
+     and the commands): a scratch project that holds this project's
+     records, the two supplier files as supplied parts and three authored
+     assemblies, `monitor-rail`, `frame-with-monitors` and
+     `enclosure-with-monitors`, each built as a STEP file and a FreeCAD
+     document, with pictures and two fit checks.
+   - Taken for granted there, each for Peter to confirm: the front is the
+     side whose bottom rail is missing, so the new rail hangs between the
+     frame rails whose tops are at 763.13 mm; it is half way from front to
+     back; the brackets lie on top of the rails; the mounts stand on top of
+     the new rail with no joint turned; both monitors have their top edge
+     to the left.
+   - Found: the new rail is as long as the frame is wide inside, 1117.6 mm.
+     The screens are at 886.5 mm above the underside of the bottom rails,
+     123.4 mm above the new rail's top; the monitors are 202.8 mm apart.
+     Of the enclosure's 479 solids the monitors and mounts interfere only
+     with the upper tank, which the CAD has twice at one place, and with
+     the platform under it (`TANK SUPPORT FRAME:1`); that frame's rails,
+     brackets and rubber mounts are clear by more than 10 mm. The mount's
+     plate is 118.4 mm across and the monitor's recess about 123 mm, an
+     estimate good to about 2 mm. The mount's four keys are wider than the
+     rail's slot and rest on its face, which lifts the mount by 2.9 mm.
+   Open, for Peter: whether the positions are right; whether the upper
+   tank's platform goes, and that tank frame with it; the recess measured
+   on the monitor; what holds the mount's tilt level under a monitor, and
+   whether the rail is stiff enough, neither of which is worked out. Then:
+   the two supplied parts and the assemblies into `designs/`, and the stack
+   of sheet, frame and bowls (item 7) on the monitors.
+   Peter on 2026-12-07 found the placement "pretty good" and asked how it
+   reaches Vault: by committing the changed assembly from here, or by
+   committing the new STEP files and placing them in Inventor himself.
+   Recommended to him, not decided: the second. Nothing here can change a
+   native assembly in Vault, only add a STEP file, and the records hold
+   positions, not the constraints an Inventor assembly needs. So the
+   placement is worked out and checked here, he places and constrains the
+   parts in Inventor from a sheet of mates and offsets and checks the
+   assembly in with the Vault add-in, and a refresh of the mirror is then
+   compared with the study. The rail is a part Vault already has; the
+   frame's other McMaster parts are native parts in a common McMaster
+   folder there, which is where the mount and the bracket would go by the
+   same convention, if they are not there already. Put to him as two
+   rounds, the same day: first the rail, the brackets and the mounts,
+   which are native parts and need nothing new but the first refresh of
+   the mirror after a real change in Vault; then the monitors, whose model
+   reaches Inventor as a STEP file referenced from a wrapper part, after
+   the pair made by hand in his test folder has shown what the add-in
+   records (`mechanical-cad/docs/direction.md`, "For Peter to decide", 4).
+   A part that references a STEP file has never been through the
+   exporter, which does not follow such a reference.
+   How the two supplier files get there, asked by Peter and recommended
+   to him the same day, not decided: converted in Inventor into one
+   native part each and saved in that common folder, as the thirteen
+   McMaster parts this project mirrors are (several of them one part of
+   many solids), with the share used only to carry the STEP files to the
+   laptop. The rule of 2026-10-23 against turning a STEP file into a
+   native body is read here as a rule for parts written in the
+   repository, whose STEP file changes; his to confirm. Such a part then
+   comes back with the mirror under `references/`, and the supplier's
+   files need not enter `designs/`. The monitor's model stays a STEP file
+   that is referenced.
+   **Later that day he did the first of it in Inventor**: he checked the
+   root assembly out, moved some parts around, added one new part and
+   checked it back into Vault. Which part, and what moved, is not known
+   here yet. So `references/` is now behind Vault for the first time, and
+   a refresh is asked of the Windows agent, which he had running: a task
+   that reads Vault and writes nothing, and delivers what changed, a
+   package of the root at its latest version and Inventor's own STEP
+   export of it. Then, here: the package imported into `references/`, the
+   new parts measured, the project validated, the assembly held against
+   Inventor's file, and the new placements held against the study. The
+   pages under `docs/` and the manual are made from these records; nothing
+   of them is regenerated before Peter has read what changed.
 7. **The bowls and their frame (Peter, 2026-11-18).** The concepts are under
    `designs/` (current state). In order:
    - The questions for the researcher, which decide the bowl: which
