@@ -13,17 +13,21 @@ their evidence runs, are in .agents/HISTORY.md.
 ## Current state (2026-11-12)
 
 - **CAD snapshot.** `references/` holds the root assembly as Vault has it
-  since 2026-12-07, file-version 999279 (version 7), in the layout of
-  `mechanical-cad`: 40 part directories and 7 assembly directories, which
-  flatten to 139 occurrences in 16 groups. FreeCAD reconstructs its 483
-  visible solids, and Inventor's own export of that version has every one
-  of them where these records put it. It was refreshed that day from
-  file-version 991056 (version 5), the snapshot accepted on 2026-10-21,
-  after Peter changed the assembly in Inventor (next work 6): two
-  assemblies at new versions, three parts new, the other 42 files as they
-  were (receipt under
-  `references/receipts/2026-12-07-windows-enclosure-refresh-01/`;
-  .agents/HISTORY.md has the record). Since 2026-11-12 the STEP files are
+  since 2026-12-08: the root at file-version 999279 (version 7) with the
+  frame at 999291 (version 5), in the layout of `mechanical-cad`: 40 part
+  directories and 7 assembly directories, which flatten to 139
+  occurrences in 16 groups. FreeCAD reconstructs its 483 visible solids,
+  and Inventor's own export of that state has every one of them where
+  these records put it. It was refreshed on 2026-12-07 from file-version
+  991056 (version 5), the snapshot accepted on 2026-10-21, after Peter
+  changed the assembly in Inventor (next work 6): two assemblies at new
+  versions, three parts new, the other 42 files as they were; and again
+  on 2026-12-08 after he changed how the monitors are constrained: the
+  frame alone at a new version, the other 46 files as they were
+  (receipts under
+  `references/receipts/2026-12-07-windows-enclosure-refresh-01/` and
+  `references/receipts/2026-12-08-windows-enclosure-refresh-02/`;
+  .agents/HISTORY.md has both records). Since 2026-11-12 the STEP files are
   AP242 with normalised headers, from the package the Windows exporter wrote
   that day of the same Vault versions (receipt under
   `references/receipts/2026-11-12-windows-package-findings-01/`; the AP214
@@ -470,29 +474,36 @@ their evidence runs, are in .agents/HISTORY.md.
      body and each the file it was converted from: the bracket and the
      mount the supplier's, the monitor the authored model, within 6e-13 of
      its volume.
-   - **Two things the fit check finds in it, for Peter** (`make fit
+   - **Two things the fit check found in it on 2026-12-07** (`make fit
      KEY=free-standing-frame` with the seven new children as subjects):
-     each monitor is centred on its mount by its body and not by its
+     each monitor was centred on its mount by its body and not by its
      mounting holes, which are 5.475 mm above the middle of the body, so
-     the holes are 5.475 mm from the mount's screws and the mount's plate
-     and screws share volume with the monitor (the top edges point
-     outwards; on their holes the monitors would each sit 5.475 mm nearer
-     the middle); and each mount's block lies on the rail, so its four
-     keys are 2.9 mm inside the rail, where the study stood the mount on
-     its keys. Both are his to change in Inventor or to leave.
-   - **A second refresh is asked (2026-12-08).** Peter changed the way he
-     did the constraints in the Inventor model and checked in. A
-     read-only task for the Windows agent is on the share and waits for
-     him to start it; it compares Vault with the delivery of 2026-12-07
-     and also reads what Inventor says of the constraints, which the
-     records here do not hold. The import on Linux follows the delivery;
-     what is said above of positions is of the state before that change.
-   Open, for Peter: those two; what the platform over the monitors is to
-   be, since the screens lie under it; the three new parts in
+     the mount's plate and screws shared volume with the monitor; and
+     each mount's block lies on the rail, so its four keys are 2.9 mm
+     inside the rail, where the study stood the mount on its keys.
+   - **Peter changed the first on 2026-12-08, in the frame's
+     constraints, and the mirror was refreshed again** (the record is in
+     .agents/HISTORY.md). Each monitor is now held on its mount by a
+     point of its hole pattern on a line of the mount's, and is turned
+     half a turn in its own plane: the four holes are on the four screws
+     (0.000 mm in the records), the plate and the screws touch the
+     monitor and cut nothing, and the top edges point towards the middle
+     of the enclosure where they pointed outwards. The bodies moved
+     5.475 mm outwards each: they span x 134.04 to 490.01 and 703.79 to
+     1059.76 mm, 213.78 mm apart and 95.94 mm from the side rails. The
+     screens are where they were, at 778.64 mm, 39.52 mm under the
+     platform. Nothing else moved. Inventor reports all 306 constraints
+     of the assembly healthy, none suppressed, before and after.
+   - **The second is as it was**: the mounts did not move, and each
+     mount's keys are 2.9 mm inside the rail in the model (316 mm3 a
+     mount). His to change in Inventor or to leave; worth a look when
+     the parts arrive, since the real mount may stand 2.9 mm higher.
+   Open, for Peter: the mounts' keys; what the platform over the monitors
+   is to be, since the screens lie under it; the three new parts in
    `finishes.toml`, which has none for them; and the manual, whose
    published package and whose curated sources (`assembly/build-scope.json`,
    `instructions.json`, `render.json`) are of the assembly before the
-   change and still name the tank support frame and the tank that are
+   changes and still name the tank support frame and the tank that are
    gone. Nothing under `docs/` was regenerated. Then: the study's
    assemblies on the mirrored parts, if they are still wanted, and the
    stack of sheet, frame and bowls (item 7) on the monitors.
@@ -590,7 +601,8 @@ For Peter to settle:
   frame and the two tanks that stood at one place. Whether that is the
   configuration to build is his.
 - The monitors' height: the screens are at 778.64 mm in the assembly of
-  2026-12-07, 39.52 mm under the tank platform, whose top is at 830.86 mm.
+  2026-12-07 and of 2026-12-08, 39.52 mm under the tank platform, whose
+  top is at 830.86 mm.
   The 584.16 mm instructed in October was the top of the lower tank where
   it then stood.
 - Curating `assembly/materials.json`.

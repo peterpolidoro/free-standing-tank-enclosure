@@ -431,3 +431,30 @@ failed; nothing was written to Vault: 4 sign-ins, 203 GET, 47 downloads), and th
   and held against the files they were converted from; the project validates; the assembly built from the
   records is Inventor's own STEP export of version 7, 483 of 483 solids within 6.3e-11 mm.
 - Against the snapshot: 7 occurrences new, 24 gone, 35 moved, none turned.
+
+## The second refresh: the monitors on their mounting holes (2026-12-08)
+
+Peter changed how the two monitors are constrained in `FREE STANDING FRAME.iam` and checked it in, and the
+mirror was refreshed the same day: a read-only task for the Windows agent, compared with its delivery of
+2026-12-07; the delivery reviewed on Linux (34 checks, none failed; nothing was written to Vault: 3 sign-ins,
+186 GET, 47 downloads), and the package imported as run `2026-12-08-windows-enclosure-refresh-02`.
+
+- Vault: the root has no new version (version 7, file-version 999279); the frame is at version 5 (999291,
+  checked in 2026-12-08T13:54:33Z); the other 45 files as they were; nothing new, nothing gone, nothing checked
+  out.
+- The import: the frame's `assembly.json` and `source.json` and `vault-lock.json`; 46 directories unchanged;
+  no part file differs, so nothing was measured again. `sync-status` before the import named the frame as
+  newer in Vault and nothing else.
+- What moved: the two monitors and nothing else. Each moved 5.475 mm along the enclosure's width, away from
+  the middle, and turned half a turn about its own thin axis; the screens face up as before.
+- Checked: the project validates; the assembly built from the records is Inventor's own STEP export of that
+  state, 483 of 483 solids within 6.3e-11 mm; the fit check of the frame's seven new children has 8
+  interferences where it had 26: the eighteen between the mounts' plates and screws and the monitors are
+  contacts now, and the eight left are the mounts' keys in the rail. The four mounting holes of each monitor
+  are on the four screws of its mount.
+- The constraints, which no record here holds, were read in Inventor on the Windows side from the files of
+  both days: 306 in the seven assembly documents each time, no joint, none suppressed, none unhealthy; the
+  same grounded and flexible occurrences and the same degrees of freedom. Only the frame's differ (flush 78
+  to 76, mate 59 to 61): for each monitor a flush of two origin planes became a mate, which is the half turn,
+  and a pair of origin planes was replaced by a point of the monitor on a line of the mount, which is the
+  5.475 mm. The six constraints that hold the mounts on the rail are the same.
