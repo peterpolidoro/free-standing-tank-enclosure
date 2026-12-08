@@ -19,19 +19,28 @@ The source is the Vault assembly
 
 resolved on 2026-10-21 as file-version 991056 (master 988153, version 5,
 revision 0, state Work in Progress, model state `[Primary]`), with 43 dependency
-versions in four folders.
+versions in four folders, and refreshed on 2026-12-07 to file-version 999279
+(version 7) with 46, after the assembly was changed in Inventor: the monitors'
+rail with its brackets, mounts and monitors is in it, one tank support frame
+and two tanks are out of it, and four rails with what stands on them were
+moved.
 
-The accepted snapshot is kept under `references/`, one directory per Vault
-file: 37 parts, each with its STEP file, what Vault and Inventor said about it
-and what FreeCAD measures of it, and 7 assemblies, each listing its direct
-children and where they sit. Flattened, they place 155 occurrences. A FreeCAD
-reconstruction reproduces the 479 solids, the volume and the bounds of the full
-assembly export. The gap between native and exported body counts was hidden
+The snapshot is kept under `references/`, one directory per Vault file: 40
+parts, each with its STEP file, what Vault and Inventor said about it and what
+FreeCAD measures of it, and 7 assemblies, each listing its direct children and
+where they sit. Flattened, they place 139 occurrences. On 2026-12-07 the
+placements were checked against Inventor's own export of the whole assembly
+at that version: each of its 483 visible solids is where these records put
+it, within 1e-10 mm. The snapshot of 2026-10-21 was accepted after a FreeCAD
+reconstruction reproduced the solids, the volume and the bounds of the full
+assembly export; the gap between native and exported body counts was hidden
 geometry, and the large volume differences were Inventor's default-accuracy
-measurements; see the [review](validation/2026-10-21-pilot-02-review.md). On
-2026-11-12 the placements were checked against a new export of the whole
-assembly from Inventor: each of its 479 visible solids is where these records
-put it, within 1e-10 mm. The part files total 19.83 MiB, the largest 3.73 MiB.
+measurements; see the [review](validation/2026-10-21-pilot-02-review.md). The
+part files total 26.71 MiB, the largest 6.31 MiB.
+
+**The manual below and the survey are of the assembly before that change**:
+the published package, its step order and the sheets under `assembly/` still
+show the tank support frame and the tanks that are gone.
 
 No assembly is stored as a file of its own. `make assemblies` lists the seven,
 and `make assembly` builds the whole enclosure, or with `KEY=<key>` any one of
@@ -41,8 +50,9 @@ FreeCAD window. They are for looking at, in FreeCAD or any other CAD
 system; they hold positions and shapes, not constraints or features, and the
 part files and manifests under `references/` stay the source.
 
-A [dimensional survey](validation/2026-10-22-reference-survey.md) flags two
-coincident tank instances that must not be counted as purchases without review.
+A [dimensional survey](validation/2026-10-22-reference-survey.md) of the
+snapshot of 2026-10-21 flagged two coincident tank instances; both are out of
+the assembly since 2026-12-07, and one tank is left.
 
 ## Visual assembly manual
 

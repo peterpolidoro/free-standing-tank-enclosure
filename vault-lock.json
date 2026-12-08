@@ -2,6 +2,17 @@
   "schema_version": 2,
   "components": [
     {
+      "key": "3136n152-t-slotted-framing",
+      "path": "references/parts/3136n152-t-slotted-framing",
+      "kind": "part",
+      "model_state": "[Primary]",
+      "master_id": "999276",
+      "version_id": "999277",
+      "native_sha256": "b2ddba774afb7fdaca78c4994e97877a6bf21b6b023e96d05240ce3503654d6d",
+      "step_sha256": "4f21cf527f3dc0a4350ed577245d885b504d2fd3a8fec296c06773ad660b3c4a",
+      "step_data_sha256": "2a77cde276ecc470c016567fc64c2568872d206c0f897b4e8aca3814c435c269"
+    },
+    {
       "key": "47065t271-aluminum-t-slotted-framing-extrusion",
       "path": "references/parts/47065t271-aluminum-t-slotted-framing-extrusion",
       "kind": "part",
@@ -11,6 +22,17 @@
       "native_sha256": "5e269131a0d26d32470b3c3f8f85149214637bb638fe964c432246defe3100ca",
       "step_sha256": "83057fab7b4fc7eb639c91b74bcba1dbb3d88670bc8fd2fb6f0e05e5c6ea9001",
       "step_data_sha256": "2bcff736a9461c03e36f14187fdd7dc5fec7a8bf89714cad948285022def12f2"
+    },
+    {
+      "key": "47065t915-t-slotted-framing",
+      "path": "references/parts/47065t915-t-slotted-framing",
+      "kind": "part",
+      "model_state": "[Primary]",
+      "master_id": "999282",
+      "version_id": "999283",
+      "native_sha256": "ada8e7ce36341d114fda0cd037691d27aa3d390fa49d6aa911a7d2d7338788ab",
+      "step_sha256": "35a1ba66ba0e8c4e7462496c56a4e442fa647fb1b548774f6c12c59eedc3dbde",
+      "step_data_sha256": "6f034f955886062c731f84a600bb8a6cf9e3ee47de2786aa2cc5c1a5e1e33c52"
     },
     {
       "key": "camera-frame",
@@ -95,8 +117,8 @@
       "kind": "assembly",
       "model_state": "[Primary]",
       "master_id": "988153",
-      "version_id": "991056",
-      "native_sha256": "d6d45e9a39cdc54e88029ab5c566ea3c8ce055aa2f2252380f214f483a206c24",
+      "version_id": "999279",
+      "native_sha256": "1ae5be52d66b619ab5db46104594faee104a2e401df9e4125eecd72a2e2d66ea",
       "step_sha256": null,
       "step_data_sha256": null
     },
@@ -106,8 +128,8 @@
       "kind": "assembly",
       "model_state": "[Primary]",
       "master_id": "990153",
-      "version_id": "990851",
-      "native_sha256": "4a9ea43566626c5305ac40d485d366ce7ade2f55352fde4ef50df86c29b651b8",
+      "version_id": "999278",
+      "native_sha256": "630cec994550b8db6b84cd2bfec97ad4d2f8e3b300bab2903ce3d81adf665b6c",
       "step_sha256": null,
       "step_data_sha256": null
     },
@@ -264,6 +286,17 @@
       "native_sha256": "4520b4a2ed46903371cd197d343590cc1d9b5d90801816588d0b32cebaad9379",
       "step_sha256": "6db39ebc513211c60fd88e1ccc5e0f312ff4d37cafaec9f0de2ecd6c1090a4d7",
       "step_data_sha256": "371c5b0ce973d80c3e6f64dc9903e09c60b3869804562323075c8cf386e84102"
+    },
+    {
+      "key": "monitor-aw2725q",
+      "path": "references/parts/monitor-aw2725q",
+      "kind": "part",
+      "model_state": "[Primary]",
+      "master_id": "999286",
+      "version_id": "999287",
+      "native_sha256": "7e0d7e2221b11df1b272c28eb8c12e2ef262a7c69c7c9e860de3152fa58d5f37",
+      "step_sha256": "8fbaf4b5b7a12a853ef2c4dd99944c33c6b6ad86baf8376138aaffec5dce9181",
+      "step_data_sha256": "798e2b6385fae598355e141b7d0e057a36124631b59fb556cbf0e7d889b9257c"
     },
     {
       "key": "panel-assembly",

@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "kind": "part",
+  "key": "monitor-aw2725q",
+  "name": "MONITOR AW2725q",
+  "model_state": "[Primary]",
+  "vault": {
+    "vault_id": "28",
+    "master_id": "999286",
+    "version_id": "999287",
+    "version_number": 1,
+    "revision": "0",
+    "lifecycle_state": "Work in Progress",
+    "checkin_date": "2026-12-07T18:21:51.243Z",
+    "path": "$/DATA/PROJECTS/_PROJECTS BY LAB/SCHULZE (LAB)/ENCLOSURE/MONITOR AW2725q.ipt",
+    "native_sha256": "7e0d7e2221b11df1b272c28eb8c12e2ef262a7c69c7c9e860de3152fa58d5f37"
+  },
+  "step": {
+    "sha256": "8fbaf4b5b7a12a853ef2c4dd99944c33c6b6ad86baf8376138aaffec5dce9181",
+    "data_sha256": "798e2b6385fae598355e141b7d0e057a36124631b59fb556cbf0e7d889b9257c",
+    "bytes": 396104,
+    "protocol": "AP242",
+    "length_unit": "mm",
+    "header_normalised": true,
+    "received_sha256": null
+  },
+  "export": {
+    "run": "2026-12-07-windows-enclosure-refresh-01",
+    "translator_result": "Successful"
+  },
+  "properties": {
+    "category": "",
+    "description": "",
+    "manufacturer": "",
+    "material": "Generic",
+    "part_number": "part",
+    "stock_number": "",
+    "title": "Standard",
+    "vendor": "HHMI: JRC - JET"
+  },
+  "bom_structure_default": "Normal",
+  "native": {
+    "length_unit": "mm",
+    "extent_mm": [609.51, 355.97, 72.63],
+    "volume_mm3": 8743124.576590968,
+    "bodies": {
+      "solid_bodies": 1,
+      "visible_solid_bodies": 1,
+      "surface_bodies": 1
+    },
+    "parameter_values": "value is in Inventor's database units (centimetre, radian); value_text is the same value in the parameter's own unit",
+    "parameters": [],
+    "holes": [],
+    "patterns": []
+  },
+  "materials": null
+}

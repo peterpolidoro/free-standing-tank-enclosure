@@ -413,3 +413,21 @@ second. The record as it stood in the plan:
    monitor's weight without its stand; whether a monitor larger than the
    arms are listed for is acceptable. Then: the measurements of the
    monitor's recess, and the arms posed at their lift joints.
+
+## The first refresh of the mirror after a change in Vault (2026-12-07)
+
+Peter changed the assembly in Inventor and checked it in (.agents/PLANS.md, next work 6), and the mirror was
+refreshed the same day: a read-only task for the Windows agent, its delivery reviewed on Linux (24 checks, none
+failed; nothing was written to Vault: 4 sign-ins, 203 GET, 47 downloads), and the package imported with
+`vault-cad import-snapshot` as run `2026-12-07-windows-enclosure-refresh-01`.
+
+- Vault: the root at version 7 (file-version 999279, by way of version 6), `FREE STANDING FRAME.iam` at version
+  4 (999278, by way of version 3); the other 42 files at the versions of the snapshot; three parts new, each at
+  version 1 and each placed by the frame; nothing checked out; no STEP file added.
+- The import: 41 directories unchanged, `tank-support-frame` rewritten in `source.json` alone (it is placed
+  once now), the root and the frame updated, three parts new. 40 parts, 7 assemblies, 139 occurrences; 32
+  overrides, all for the camera frame, where the snapshot had twelve more for the frame.
+- Checked: `sync-status` before the import named exactly those changes; the three new parts measured, valid,
+  and held against the files they were converted from; the project validates; the assembly built from the
+  records is Inventor's own STEP export of version 7, 483 of 483 solids within 6.3e-11 mm.
+- Against the snapshot: 7 occurrences new, 24 gone, 35 moved, none turned.

@@ -12,10 +12,18 @@ their evidence runs, are in .agents/HISTORY.md.
 
 ## Current state (2026-11-12)
 
-- **CAD snapshot.** `references/` holds the accepted snapshot of Vault
-  file-version 991056 in the layout of `mechanical-cad`: 37 part directories
-  and 7 assembly directories, which flatten to 155 occurrences in 17 groups.
-  FreeCAD reconstructs its 479 solids. Since 2026-11-12 the STEP files are
+- **CAD snapshot.** `references/` holds the root assembly as Vault has it
+  since 2026-12-07, file-version 999279 (version 7), in the layout of
+  `mechanical-cad`: 40 part directories and 7 assembly directories, which
+  flatten to 139 occurrences in 16 groups. FreeCAD reconstructs its 483
+  visible solids, and Inventor's own export of that version has every one
+  of them where these records put it. It was refreshed that day from
+  file-version 991056 (version 5), the snapshot accepted on 2026-10-21,
+  after Peter changed the assembly in Inventor (next work 6): two
+  assemblies at new versions, three parts new, the other 42 files as they
+  were (receipt under
+  `references/receipts/2026-12-07-windows-enclosure-refresh-01/`;
+  .agents/HISTORY.md has the record). Since 2026-11-12 the STEP files are
   AP242 with normalised headers, from the package the Windows exporter wrote
   that day of the same Vault versions (receipt under
   `references/receipts/2026-11-12-windows-package-findings-01/`; the AP214
@@ -421,60 +429,73 @@ their evidence runs, are in .agents/HISTORY.md.
    whether the rail is stiff enough, neither of which is worked out. Then:
    the two supplied parts and the assemblies into `designs/`, and the stack
    of sheet, frame and bowls (item 7) on the monitors.
-   Peter on 2026-12-07 found the placement "pretty good" and asked how it
-   reaches Vault: by committing the changed assembly from here, or by
-   committing the new STEP files and placing them in Inventor himself.
-   Recommended to him, not decided: the second. Nothing here can change a
-   native assembly in Vault, only add a STEP file, and the records hold
-   positions, not the constraints an Inventor assembly needs. So the
-   placement is worked out and checked here, he places and constrains the
-   parts in Inventor from a sheet of mates and offsets and checks the
-   assembly in with the Vault add-in, and a refresh of the mirror is then
-   compared with the study. The rail is a part Vault already has; the
-   frame's other McMaster parts are native parts in a common McMaster
-   folder there, which is where the mount and the bracket would go by the
-   same convention, if they are not there already. Put to him as two
-   rounds, the same day: first the rail, the brackets and the mounts,
-   which are native parts and need nothing new but the first refresh of
-   the mirror after a real change in Vault; then the monitors, whose model
-   reaches Inventor as a STEP file referenced from a wrapper part, after
-   the pair made by hand in his test folder has shown what the add-in
-   records (`mechanical-cad/docs/direction.md`, "For Peter to decide", 4).
-   A part that references a STEP file has never been through the
-   exporter, which does not follow such a reference.
-   How the two supplier files get there, asked by Peter and recommended
-   to him the same day, not decided: converted in Inventor into one
-   native part each and saved in that common folder, as the thirteen
-   McMaster parts this project mirrors are (several of them one part of
-   many solids), with the share used only to carry the STEP files to the
-   laptop. The rule of 2026-10-23 against turning a STEP file into a
-   native body is read here as a rule for parts written in the
-   repository, whose STEP file changes; his to confirm. Such a part then
-   comes back with the mirror under `references/`, and the supplier's
-   files need not enter `designs/`. The monitor's model stays a STEP file
-   that is referenced.
-   Where that file is, told to him that day: `part.step` of
-   `aw2725q-monitor` in the shared clone, and the same bytes in his test
-   folder in Vault since 2026-11-17, which the reference route's pilot
-   needs left as it is. Recommended, not decided: the McMaster parts
-   checked in and the mirror refreshed first; the pair of the Windows
-   agent's page made by hand in the test folder, to see what the add-in
-   does with a STEP file at a check-in; then the file added to this
-   project's folder in Vault through the publication tool, on his word,
-   so that the project records it, and a part that holds it as a
-   reference model placed twice.
-   **Later that day he did the first of it in Inventor**: he checked the
-   root assembly out, moved some parts around, added one new part and
-   checked it back into Vault. Which part, and what moved, is not known
-   here yet. So `references/` is now behind Vault for the first time, and
-   a refresh is asked of the Windows agent, which he had running: a task
-   that reads Vault and writes nothing, and delivers what changed, a
-   package of the root at its latest version and Inventor's own STEP
-   export of it. Then, here: the package imported into `references/`, the
-   new parts measured, the project validated, the assembly held against
-   Inventor's file, and the new placements held against the study. The
-   pages under `docs/` and the manual are made from these records; nothing
-   of them is regenerated before Peter has read what changed.
+   **How it reached Vault (Peter, 2026-12-07).** He found the placement
+   "pretty good" and asked how it gets into Vault. Nothing here can change
+   a native assembly there, only add a STEP file, and the records hold
+   positions, not the constraints an Inventor assembly needs; so he did it
+   in Inventor himself, as recommended. As far as he has said: he checked
+   the root assembly out, moved some parts around and added a part; he
+   placed the McMaster parts; he converted the STEP file of the monitor's
+   model (`designs/parts/aw2725q-monitor/part.step`, taken from the
+   shared clone) into a native part and placed two of it; and he checked
+   everything in. Not known here until the mirror is refreshed: the names
+   and folders of the new files, whether the two McMaster files were
+   converted into one native part each as recommended, what moved, and
+   whether anything was removed.
+   - **What that settles, and what it leaves.** The monitor is a native
+     part in Vault converted from its STEP file, an exception Peter made
+     to the rule of 2026-10-23 after he was told what it costs
+     (`mechanical-cad/docs/direction.md`, "Decided", 2026-12-07). The rule
+     stands for parts designed and made here, and the reference route for
+     those is still to be tried in his test folder. The part in Vault no
+     longer follows the model: when `aw2725q-monitor` changes, it is
+     converted again by hand. The monitor will be in the project twice,
+     authored under `designs/` and mirrored under `references/`, and the
+     supplier's files need not enter `designs/`: the study's assemblies
+     can place the mirrored parts.
+   - **The mirror was refreshed the same day** (current state; the record
+     is in .agents/HISTORY.md), and it shows what he built. In the frame
+     turned Z up, millimetres: the two rails from front to back are
+     104.99 mm lower, their tops at 658.14; the two from left to right are
+     329.25 mm higher, at 734.34 to 772.44, and the one tank support frame
+     that is left stands on them, its platform at 818.16 to 830.86 and its
+     tank on that; the other tank support frame and the tank the root
+     placed by itself are gone. The new rail hangs between the lowered
+     pair, half way from front to back and flush with them, a tee bracket
+     on top at each end, the mounts 279.4 mm from each end: where the
+     study has them, 104.99 mm lower. The screens are at 778.64 mm,
+     39.52 mm under the platform. The moved tank frame interferes with
+     nothing. The three new parts are `3136n152-t-slotted-framing`,
+     `47065t915-t-slotted-framing` and `monitor-aw2725q`, each a converted
+     body and each the file it was converted from: the bracket and the
+     mount the supplier's, the monitor the authored model, within 6e-13 of
+     its volume.
+   - **Two things the fit check finds in it, for Peter** (`make fit
+     KEY=free-standing-frame` with the seven new children as subjects):
+     each monitor is centred on its mount by its body and not by its
+     mounting holes, which are 5.475 mm above the middle of the body, so
+     the holes are 5.475 mm from the mount's screws and the mount's plate
+     and screws share volume with the monitor (the top edges point
+     outwards; on their holes the monitors would each sit 5.475 mm nearer
+     the middle); and each mount's block lies on the rail, so its four
+     keys are 2.9 mm inside the rail, where the study stood the mount on
+     its keys. Both are his to change in Inventor or to leave.
+   - **A second refresh is asked (2026-12-08).** Peter changed the way he
+     did the constraints in the Inventor model and checked in. A
+     read-only task for the Windows agent is on the share and waits for
+     him to start it; it compares Vault with the delivery of 2026-12-07
+     and also reads what Inventor says of the constraints, which the
+     records here do not hold. The import on Linux follows the delivery;
+     what is said above of positions is of the state before that change.
+   Open, for Peter: those two; what the platform over the monitors is to
+   be, since the screens lie under it; the three new parts in
+   `finishes.toml`, which has none for them; and the manual, whose
+   published package and whose curated sources (`assembly/build-scope.json`,
+   `instructions.json`, `render.json`) are of the assembly before the
+   change and still name the tank support frame and the tank that are
+   gone. Nothing under `docs/` was regenerated. Then: the study's
+   assemblies on the mirrored parts, if they are still wanted, and the
+   stack of sheet, frame and bowls (item 7) on the monitors.
 7. **The bowls and their frame (Peter, 2026-11-18).** The concepts are under
    `designs/` (current state). In order:
    - The questions for the researcher, which decide the bowl: which
@@ -564,12 +585,14 @@ For Peter to settle:
   sub-assembly too; the earlier script builds a document of the root only
   (checked by solid count, volume and bounds) and nothing reads its output.
   Remove it, or keep it?
-- The intended tank configuration. The CAD count is three, and two of the
-  three (the tank at the root and the one inside `TANK SUPPORT FRAME:1`) sit at
-  the same position.
-- The monitor height reference: the lower platform's top is at 501.6 mm, the
-  instructed 584.16 mm is the top of the lower tank resting on it. Paused with
-  the placement pilot.
+- The intended tank configuration. Since 2026-12-07 the CAD has one tank,
+  in the one tank support frame that is left; Peter took out the other
+  frame and the two tanks that stood at one place. Whether that is the
+  configuration to build is his.
+- The monitors' height: the screens are at 778.64 mm in the assembly of
+  2026-12-07, 39.52 mm under the tank platform, whose top is at 830.86 mm.
+  The 584.16 mm instructed in October was the top of the lower tank where
+  it then stood.
 - Curating `assembly/materials.json`.
 
 Not started:

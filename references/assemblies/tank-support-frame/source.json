@@ -16,7 +16,7 @@
     "native_sha256": "907e3d488ac69be2cf0ee1366e8eee4ba2c061c4ee179678d6dc22a063a75215"
   },
   "export": {
-    "run": "2026-11-12-windows-package-findings-01"
+    "run": "2026-12-07-windows-enclosure-refresh-01"
   },
   "properties": {
     "category": "",
@@ -30,7 +30,7 @@
   },
   "native": {
     "length_unit": "in",
-    "instances_in_export": 2,
+    "instances_in_export": 1,
     "children": 22,
     "design_view_representation": "[Primary]",
     "positional_representation": "[Primary]",

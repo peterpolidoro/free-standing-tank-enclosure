@@ -7,16 +7,16 @@
   "vault": {
     "vault_id": "28",
     "master_id": "990153",
-    "version_id": "990851",
-    "version_number": 2,
+    "version_id": "999278",
+    "version_number": 4,
     "revision": "0",
     "lifecycle_state": "Work in Progress",
-    "checkin_date": "2026-09-09T14:36:01.31Z",
+    "checkin_date": "2026-12-07T18:29:06.047Z",
     "path": "$/DATA/PROJECTS/_PROJECTS BY LAB/SCHULZE (LAB)/ENCLOSURE/FREE STANDING FRAME.iam",
-    "native_sha256": "4a9ea43566626c5305ac40d485d366ce7ade2f55352fde4ef50df86c29b651b8"
+    "native_sha256": "630cec994550b8db6b84cd2bfec97ad4d2f8e3b300bab2903ce3d81adf665b6c"
   },
   "export": {
-    "run": "2026-11-12-windows-package-findings-01"
+    "run": "2026-12-07-windows-enclosure-refresh-01"
   },
   "properties": {
     "category": "",
@@ -31,7 +31,7 @@
   "native": {
     "length_unit": "in",
     "instances_in_export": 1,
-    "children": 45,
+    "children": 52,
     "design_view_representation": "[Primary]",
     "positional_representation": "[Primary]",
     "level_of_detail": "[Primary]"
