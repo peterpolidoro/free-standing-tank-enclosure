@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "key": "bowl-sheet",
+  "length_unit": "mm",
+  "features": [
+    {
+      "id": "support-face",
+      "kind": "plane",
+      "point": [329.2, 0.0, 0.0],
+      "normal": [0.0, 0.0, -1.0],
+      "note": "The underside of the flange: what rests on the supports, and on the upper face of the mould.",
+      "expect": [
+        {"point": [329.2, 0.0, 0.3], "is": "material"},
+        {"point": [329.2, 0.0, -0.3], "is": "empty"}
+      ]
+    },
+    {"id": "rim", "kind": "plane", "point": [329.2, 0.0, 3.175], "normal": [0.0, 0.0, 1.0], "note": "The upper face of the flange, which the openings of the bowls lie in."},
+    {
+      "id": "middle",
+      "kind": "point",
+      "point": [0.0, 0.0, 0.0],
+      "note": "The middle of the bowls, in the plane of the flange's underside. It lies over the middle of a monitor's lit area when the sheet is in place."
+    },
+    {
+      "id": "trimmed-edge",
+      "kind": "outline",
+      "point": [0.0, 0.0, 0.0],
+      "normal": [0.0, 0.0, 1.0],
+      "x": [1.0, 0.0, 0.0],
+      "polygon": [[-330.2, -228.6], [330.2, -228.6], [330.2, 228.6], [-330.2, 228.6]],
+      "corner_radius": 6.0,
+      "note": "The outline of the trimmed part: 660.4 x 457.2 mm."
+    },
+    {
+      "id": "bowl-1",
+      "kind": "axis",
+      "point": [-196.6567, -85.9998, -20.0],
+      "direction": [0.0, 0.0, 1.0],
+      "note": "A bowl is round about this line. The point is the middle of the underside of its floor.",
+      "expect": [
+        {"point": [-196.6567, -85.9998, -19.7], "is": "material"},
+        {"point": [-196.6567, -85.9998, -20.3], "is": "empty"}
+      ]
+    },
+    {
+      "id": "bowl-2",
+      "kind": "axis",
+      "point": [0.0, -85.9998, -20.0],
+      "direction": [0.0, 0.0, 1.0],
+      "expect": [
+        {"point": [0.0, -85.9998, -19.7], "is": "material"},
+        {"point": [0.0, -85.9998, -20.3], "is": "empty"}
+      ]
+    },
+    {
+      "id": "bowl-3",
+      "kind": "axis",
+      "point": [196.6567, -85.9998, -20.0],
+      "direction": [0.0, 0.0, 1.0],
+      "expect": [
+        {"point": [196.6567, -85.9998, -19.7], "is": "material"},
+        {"point": [196.6567, -85.9998, -20.3], "is": "empty"}
+      ]
+    },
+    {
+      "id": "bowl-4",
+      "kind": "axis",
+      "point": [-196.6567, 85.9998, -20.0],
+      "direction": [0.0, 0.0, 1.0],
+      "expect": [
+        {"point": [-196.6567, 85.9998, -19.7], "is": "material"},
+        {"point": [-196.6567, 85.9998, -20.3], "is": "empty"}
+      ]
+    },
+    {
+      "id": "bowl-5",
+      "kind": "axis",
+      "point": [0.0, 85.9998, -20.0],
+      "direction": [0.0, 0.0, 1.0],
+      "expect": [
+        {"point": [0.0, 85.9998, -19.7], "is": "material"},
+        {"point": [0.0, 85.9998, -20.3], "is": "empty"}
+      ]
+    },
+    {
+      "id": "bowl-6",
+      "kind": "axis",
+      "point": [196.6567, 85.9998, -20.0],
+      "direction": [0.0, 0.0, 1.0],
+      "expect": [
+        {"point": [196.6567, 85.9998, -19.7], "is": "material"},
+        {"point": [196.6567, 85.9998, -20.3], "is": "empty"}
+      ]
+    },
+    {
+      "id": "floor",
+      "kind": "plane",
+      "point": [-196.6567, -85.9998, -16.825],
+      "normal": [0.0, 0.0, 1.0],
+      "note": "The flat floor inside the first bowl, 136.16 mm across: what a fish swims over and the display is seen through."
+    },
+    {
+      "id": "opening-edge",
+      "kind": "point",
+      "point": [-116.6567, -85.9998, 3.175],
+      "note": "Where the upper face of the first bowl's wall would meet the rim if the rim had no radius: the opening is 160 mm across. Its distance from the axis is the radius a layout keeps over the display."
+    },
+    {"id": "floor-under-edge", "kind": "point", "point": [-128.5742, -85.9998, -20.0], "note": "Under the first bowl, where the flat underside of the floor ends and the radius into the wall begins."},
+    {
+      "id": "wall-foot-under",
+      "kind": "point",
+      "point": [-115.5994, -85.9998, -9.1128],
+      "note": "Under the first bowl, where that radius ends and the straight wall begins. The mould's vents come out between this point and the one before."
+    }
+  ]
+}

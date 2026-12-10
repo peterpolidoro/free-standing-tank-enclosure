@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "name": "Bowls formed in one sheet",
+  "status": "Concept, to try spacings with in the enclosure's model. Nothing is to be made from it before the former, the material and whoever makes the mould are known.",
+  "units": "mm",
+  "bowl": {
+    "asked": {
+      "note": "Peter, 2026-12-10: six bowls in the sheet, each 16 cm in diameter and 2 cm deep, the slope of the sides whatever forms best. Read here as the inside diameter at the rim and the inside depth, as in studies/bowls.",
+      "opening_diameter": 160.0,
+      "depth": 20.0
+    },
+    "assumed": {
+      "note": "Not asked for. Chosen so that the sheet forms into a cavity without thinning much and two rows fit over one display.",
+      "wall_draft_deg": 10.0,
+      "floor_corner_radius": 10.0,
+      "rim_radius": 6.0
+    }
+  },
+  "sheet": {
+    "note": "The formed part as it is trimmed. Peter named acrylic, 1/8 in thick, in sheets of 18 x 24 in or 24 x 36 in; the outline here is cut from the larger and reaches beyond the monitor's body on every side, so that the sheet can be carried round its edges.",
+    "thickness": 3.175,
+    "length": 660.4,
+    "width": 457.2,
+    "corner_radius": 6.0
+  },
+  "layout": {
+    "note": "Bowls in columns along the sheet's length (the display's width) and rows along its width, about the middle of the sheet, which lies over the middle of the lit area. A pitch is the distance between two bowls' axes; \"auto\" spaces the bowls evenly over the lit area where the limits allow it.",
+    "columns": 3,
+    "rows": 2,
+    "pitch_x": "auto",
+    "pitch_y": "auto"
+  },
+  "limits": {
+    "note": "A layout that breaks one of these is refused, with the amount it is short by.",
+    "opening_inside_display": 0.0,
+    "least_flat_between_rims": 1.0,
+    "least_flat_to_edge": 20.0
+  },
+  "stock": {
+    "note": "What the blank is cut from, and how far the blank has to reach beyond the mould for the former's frame. The second is a guess until the former is known.",
+    "stock_length": 914.4,
+    "stock_width": 609.6,
+    "clamp_margin": 25.0
+  },
+  "mould": {
+    "note": "The tool the sheet is formed into: a plate with a cavity for every bowl. Not asked for beyond that there is one.",
+    "shrinkage": 0.005,
+    "plate_thickness": 38.1,
+    "margin": 25.0,
+    "vent_count": 16,
+    "vent_diameter": 0.8,
+    "vent_land": 3.0,
+    "vent_relief_diameter": 4.0,
+    "channel_width": 6.0,
+    "channel_depth": 3.0
+  },
+  "over_the_monitor": {
+    "note": "Where the sheet is drawn over a monitor in the assembly monitor-with-bowl-sheet. A placeholder: the height is what the enclosure's model is to settle.",
+    "clearance_over_screen": 10.0
+  },
+  "what_the_numbers_mean": {
+    "bowl.asked.opening_diameter": "Inside diameter of a bowl where its wall would meet the upper face of the flange.",
+    "bowl.asked.depth": "From the upper face of the flange down to the floor inside.",
+    "bowl.assumed.wall_draft_deg": "How far the wall leans outwards from the bowl's axis, going up.",
+    "bowl.assumed.floor_corner_radius": "Radius between the flat floor and the wall, on the side the water touches. The mould's is larger by the sheet's thickness.",
+    "bowl.assumed.rim_radius": "Radius where the wall turns into the flange, on the side the water touches. The mould's edge has this radius less the sheet's thickness, so it cannot be smaller than the sheet is thick.",
+    "sheet.thickness": "Of the sheet before forming, drawn everywhere. A formed part is thinner in the bowls.",
+    "sheet.length": "Of the trimmed part, along the columns of bowls and the monitor's long side.",
+    "sheet.width": "Of the trimmed part, along the rows.",
+    "limits.opening_inside_display": "How far inside the lit area the opening of every bowl has to stay.",
+    "limits.least_flat_between_rims": "The least flat left between the rim radii of two neighbouring bowls: the flat top of the mould's wall between two cavities.",
+    "limits.least_flat_to_edge": "The least flat flange between the rim radius of an outer bowl and the trimmed edge.",
+    "stock.clamp_margin": "How far the blank reaches beyond the mould on every side.",
+    "mould.shrinkage": "The mould is the space under the sheet enlarged by this fraction, because the formed sheet shrinks as it cools. Design guides give 0.3 to 0.8 per cent for acrylic; the first trial part, measured, replaces it.",
+    "mould.plate_thickness": "Of the mould. 38.1 mm is two boards of 3/4 in or one plate of 1.5 in.",
+    "mould.margin": "How far the mould reaches beyond the trimmed edge of the sheet, so that the flange is formed flat to its edge.",
+    "mould.vent_count": "Vents in each cavity, evenly round its bottom corner, where the sheet arrives last and air would be trapped. A cavity does not form without them. 0 for none.",
+    "mould.vent_diameter": "Of a vent where it meets the formed surface. Kept under a millimetre so that a sheet of this thickness does not show it.",
+    "mould.vent_land": "How far below a cavity's floor a vent keeps that diameter.",
+    "mould.vent_relief_diameter": "Of the wider hole that meets each vent from below.",
+    "mould.channel_width": "Of the channels in the underside: a ring through the feet of the vents of each cavity and straight ones through the middles of the cavities from edge to edge. They carry the air from the vents to the former's table when the plate lies flat on it. 0 for none.",
+    "mould.channel_depth": "Of those channels.",
+    "over_the_monitor.clearance_over_screen": "Between the screen and the underside of the bowls' floors, in the assembly."
+  }
+}

@@ -8,8 +8,10 @@ below is accepted as reference geometry. Nothing in the manual is reviewed or
 physically validated, no purchase list is approved, and the monitor and bowl
 changes are not designed. Since 2026-11-18 the bowls, the plug they are formed
 over and their frame exist as concepts under `designs/`
-([Bowls and their frame](#bowls-and-their-frame-concepts)); their dimensions
-are not confirmed and nothing has been made.
+([Bowls and their frame](#bowls-and-their-frame-concepts)), and since
+2026-12-10 six bowls formed in one sheet and the mould for it
+([Six bowls formed in one sheet](#six-bowls-formed-in-one-sheet-concept));
+their dimensions are not confirmed and nothing has been made.
 
 ## The CAD snapshot
 
@@ -128,6 +130,30 @@ flanges of the two rows; the largest opening that fits with a 5 mm flange is
 160.9 mm. None of this is released; the bowl's dimensions are to be confirmed
 before a tool is made.
 
+## Six bowls formed in one sheet (concept)
+
+Since 2026-12-10 the same bowl is also drawn six at a time, formed into one
+sheet that is carried by its flat rim over a monitor, with the mould it is
+formed into:
+
+- the [bowl sheet](designs/parts/bowl-sheet/README.md): 1/8 in sheet,
+  26 x 18 in trimmed, six bowls of 160 mm in three columns and two rows,
+  with why it is formed into a cavity and what is open;
+- the [mould](designs/parts/bowl-sheet-mould/README.md), a plate with six
+  cavities, built from the sheet's solid, with its vents and the channels
+  under it;
+- [one monitor with the sheet over it](designs/assemblies/monitor-with-bowl-sheet/README.md).
+
+They follow from a file of numbers of their own,
+[`studies/bowl-sheet/study.json`](studies/bowl-sheet/README.md): `make
+bowl-sheet-show SET='pitch_x=180'` says at once what would follow from
+another number, and after the study is edited `make bowl-sheet` writes,
+builds and checks everything.
+[The numbers as they stand](studies/bowl-sheet/summary.md) are written by
+its script. The two STEP files are `designs/parts/bowl-sheet/part.step` and
+`designs/parts/bowl-sheet-mould/part.step`. Drawn to try spacings with in
+the enclosure's model; nothing is released and nothing has been made.
+
 ## The Inventor requirement
 
 The manager's brief requires design work in Inventor and completed records in
@@ -148,7 +174,8 @@ sketches, an extrusion, an edit and a restore) and stays available.
   its parameters and checks, and the STEP file built from them, which is the
   deliverable.
 - `studies/`: numbers that several authored parts share, and the script that
-  writes those parts' parameters and checks from them (`studies/bowls/`).
+  writes those parts' parameters and checks from them (`studies/bowls/`,
+  `studies/bowl-sheet/`).
 - `drawings/`: supporting drawings and specifications.
 - `assembly/`: manual sources/build recipe, geometry survey, and procurement audit sheets.
 - `vault-project.toml`: server identity and project locator; no credentials.
@@ -191,6 +218,8 @@ make open                        # build the whole enclosure if need be, then op
 make open KEY=camera-frame       # the same for one assembly
 make bowls                       # the bowls, their plug and frame from studies/bowls/study.json: write, build, check
 make bowl-show SET='depth=25'    # what would follow from another number, at once, without writing anything
+make bowl-sheet                  # six bowls formed in one sheet and the mould, from studies/bowl-sheet/study.json
+make bowl-sheet-show SET='pitch_x=180'   # what would follow from another number, without writing anything
 make part KEY=bowl               # build an authored part from its program; make picture KEY=bowl draws it
 make picture KEY=monitor-with-bowls COLOUR=1 CUT=-y   # cut open, every part in a colour of its own
 make picture KEY=free-standing-enclosure FINISH=1     # every part as finishes.toml says it looks

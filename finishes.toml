@@ -91,6 +91,8 @@ shulze-2w-353-tank = "clear-acrylic"
 tank-support-platform = "clear-acrylic"
 display-cover-sheet = "clear-acrylic"
 bowl = "clear-plastic"
+# Peter named acrylic for the sheet the bowls are formed in (2026-12-10); the material is not chosen
+bowl-sheet = "clear-acrylic"
 aw2725q-nominal-envelope = "envelope"
 
 # Without a finish, because no record says what they look like:
@@ -100,3 +102,4 @@ aw2725q-nominal-envelope = "envelope"
 #   mcmaster-9293k121-constant-force-spring, t-slot-corner-47065t242      "Generic" in CAD
 #   aw2725q-monitor                           the monitor's colour is not in its drawing
 #   bowl-forming-plug, bowl-frame             materials not chosen (studies/bowls)
+#   bowl-sheet-mould                          material not chosen (studies/bowl-sheet)

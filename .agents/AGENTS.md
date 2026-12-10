@@ -28,7 +28,10 @@ hand. Author changes under designs/. The bowl parts (`bowl`,
 `monitor-with-bowls` follow from `studies/bowls/study.json`: edit the study
 and run `make bowls`. Their `parameters.json`, `checks.json`,
 `interface.json` and `assembly.json` are written by `studies/bowls/derive.py`
-and say so; do not edit them (studies/bowls/README.md). The layout of both is specified and
+and say so; do not edit them (studies/bowls/README.md). In the same way
+`bowl-sheet`, `bowl-sheet-mould` and the assembly `monitor-with-bowl-sheet`
+follow from `studies/bowl-sheet/study.json`: edit that study and run
+`make bowl-sheet` (studies/bowl-sheet/README.md). The layout of both is specified and
 validated in `mechanical-cad`; the scripts under assembly/ read the scene
 flattened from them into .cache/ (`make reference-scene`).
 

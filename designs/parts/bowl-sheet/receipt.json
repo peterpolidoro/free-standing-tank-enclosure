@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "key": "bowl-sheet",
+  "name": "Bowl sheet: 6 bowls formed in one sheet",
+  "step": {
+    "sha256": "8ea5b7b4143d27e18ef675494e10048e54ecb36cd3280527e0ff0049f8f2654b",
+    "data_sha256": "00f0bcf596db20f613f8a51fed2f5968dcdc826784f921411b8a21a42846bfa2",
+    "bytes": 61850,
+    "length_unit": "mm",
+    "header_normalised": true
+  },
+  "program": {
+    "file": "build.py",
+    "sha256": "ee5f6c1c3481241de80b086cf1c3a42a969885d541e5acdd651bc12441694adb"
+  },
+  "parameters": {
+    "file": "parameters.json",
+    "sha256": "2d93f032287375b2479f5b6e2bb2b17a72a6a1d473f6f9298dcc9f28f7533ab6"
+  },
+  "tool": {
+    "name": "FreeCAD",
+    "version": "1.1.3",
+    "kernel": "OpenCASCADE",
+    "kernel_version": "7.9.3",
+    "integration": {
+      "method": "adaptive",
+      "relative_tolerance": 1e-07,
+      "bindings": "OCP",
+      "bindings_version": "7.9.3.1"
+    },
+    "library": {
+      "name": "build123d",
+      "version": "0.12.0",
+      "bindings": "OCP",
+      "bindings_version": "7.9.3.1"
+    }
+  },
+  "reimport": {
+    "passed": true,
+    "differences": [],
+    "tolerance": {
+      "relative": 1e-06,
+      "length_mm": 1e-06
+    }
+  }
+}

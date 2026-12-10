@@ -17,7 +17,7 @@ GUIX_SHELL_SITE = guix shell --pure -m .guix/manifest-site.scm
 SITE_DIR = site
 
 .DEFAULT_GOAL := help
-.PHONY: help mechanical-cad validate check part fit cut print print-check section bowls bowl-pictures bowl-show bowl-options bowl-variant assemblies assembly open picture reference-scene site site-serve site-pages \
+.PHONY: help mechanical-cad validate check part fit cut print print-check section bowls bowl-pictures bowl-show bowl-options bowl-variant bowl-sheet bowl-sheet-show bowl-sheet-pictures bowl-sheet-variant assemblies assembly open picture reference-scene site site-serve site-pages \
         phase-parts-list draft-instructions materials-manifest
 
 help:
@@ -47,6 +47,11 @@ help:
 	@echo "  make bowl-show SET='opening_diameter=150 flange_width=8'   what would follow from other numbers; nothing is written"
 	@echo "  make bowl-options        which bowl sizes fit a monitor (studies/bowls/options.md)"
 	@echo "  make bowl-variant NAME=N SET='...'   the same parts with other numbers, built in .cache/bowl-variants/N"
+	@echo "Six bowls formed in one sheet, and the mould (studies/bowl-sheet/study.json; studies/bowl-sheet/README.md):"
+	@echo "  make bowl-sheet          write what follows from the study, build the sheet and its mould, check them"
+	@echo "  make bowl-sheet-show SET='pitch_x=180 sheet.length=609.6'   what would follow from other numbers; nothing is written"
+	@echo "  make bowl-sheet-pictures the sheet and the mould as pictures, and the sheet over a monitor cut through a row"
+	@echo "  make bowl-sheet-variant NAME=N SET='...'   the same parts with other numbers, built in .cache/bowl-sheet-variants/N"
 	@echo "Documentation site:"
 	@echo "  make site                build it into $(SITE_DIR)/"
 	@echo "  make site-serve          serve it locally"
@@ -130,6 +135,40 @@ bowl-variant: mechanical-cad
 	@$(BOWL_VARIANT_MAKE) fit KEY=monitor-with-bowls SUBJECT="$$($(BOWLS_DERIVE) --subjects "$(CURDIR)/$(BOWL_VARIANTS)/$(NAME)/studies/bowls/study.json")" CLEARANCE=3
 	@$(BOWL_VARIANT_MAKE) print-check KEY=bowl-forming-plug
 	@echo "The variant is in $(BOWL_VARIANTS)/$(NAME); open it with: make -C $(MECHANICAL_CAD) open PROJECT=$(CURDIR)/$(BOWL_VARIANTS)/$(NAME) KEY=monitor-with-bowls"
+
+# Six bowls formed in one sheet and the mould the sheet is formed into follow from studies/bowl-sheet/study.json.
+# studies/bowl-sheet/derive.py writes each part's parameters, checks and interface and the assembly from it; the
+# mould is built against the sheet's solid, so the sheet is built first.
+BOWL_SHEET_DERIVE = guix shell --pure -m manifest.scm -- python3 -B studies/bowl-sheet/derive.py
+BOWL_SHEET_VARIANTS = .cache/bowl-sheet-variants
+BOWL_SHEET_VARIANT_MAKE = $(MAKE) --no-print-directory -C "$(MECHANICAL_CAD)" PROJECT="$(CURDIR)/$(BOWL_SHEET_VARIANTS)/$(NAME)"
+
+bowl-sheet: mechanical-cad
+	$(BOWL_SHEET_DERIVE)
+	@$(MECHANICAL_CAD_MAKE) parts KEY="bowl-sheet-mould"
+	@$(MECHANICAL_CAD_MAKE) check
+	@$(MECHANICAL_CAD_MAKE) assembly KEY=monitor-with-bowl-sheet
+	@$(MECHANICAL_CAD_MAKE) fit KEY=monitor-with-bowl-sheet SUBJECT="BOWL SHEET:1" CLEARANCE=5
+
+bowl-sheet-show:
+	@$(BOWL_SHEET_DERIVE) --show $(SET)
+
+# Pictures into .cache/pictures/: the sheet and the mould from above and below, the sheet over a monitor in
+# colour, and that stack cut through the middle of the first row of bowls as a drawing to scale.
+bowl-sheet-pictures: mechanical-cad
+	@$(MECHANICAL_CAD_MAKE) picture KEY=bowl-sheet VIEWS=iso,below UP=+Z
+	@$(MECHANICAL_CAD_MAKE) picture KEY=bowl-sheet-mould VIEWS=iso,below UP=+Z
+	@$(MECHANICAL_CAD_MAKE) picture KEY=monitor-with-bowl-sheet COLOUR=1 VIEWS=+z,iso
+	@$(MECHANICAL_CAD_MAKE) section KEY=monitor-with-bowl-sheet CUT="$$($(BOWL_SHEET_DERIVE) --row)"
+
+bowl-sheet-variant: mechanical-cad
+	@test -n "$(NAME)" || { echo "name the variant: make bowl-sheet-variant NAME=tight SET='pitch_x=175'"; exit 2; }
+	$(BOWL_SHEET_DERIVE) --out "$(CURDIR)/$(BOWL_SHEET_VARIANTS)/$(NAME)" $(SET)
+	@$(BOWL_SHEET_VARIANT_MAKE) parts KEY="bowl-sheet-mould"
+	@$(BOWL_SHEET_VARIANT_MAKE) check
+	@$(BOWL_SHEET_VARIANT_MAKE) assembly KEY=monitor-with-bowl-sheet
+	@$(BOWL_SHEET_VARIANT_MAKE) fit KEY=monitor-with-bowl-sheet SUBJECT="BOWL SHEET:1" CLEARANCE=5
+	@echo "The variant is in $(BOWL_SHEET_VARIANTS)/$(NAME); its STEP files are designs/parts/bowl-sheet/part.step and designs/parts/bowl-sheet-mould/part.step there"
 
 # What can be built: every assembly under references/assemblies/ and designs/assemblies/.
 assemblies: mechanical-cad

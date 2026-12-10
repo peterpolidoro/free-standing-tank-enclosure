@@ -168,6 +168,50 @@ their evidence runs, are in .agents/HISTORY.md.
   base down: no face flatter than 45° looks down and nothing starts in
   mid-air, after each vent's relief was given a conical roof. Nothing was
   formed, cut, sliced or printed.
+- **Six bowls formed in one sheet, and the mould for it, as concepts
+  (2026-12-10).** Peter asked for the formed sheet and its mould as STEP
+  files, to put into the Inventor model and try spacings with: six bowls in
+  one sheet, each 16 cm across and 2 cm deep, the slope whatever forms
+  best, the sheet carried round its edges; he named acrylic, 1/8 in, in
+  sheets of 18 x 24 in or 24 x 36 in, and asked which size and thickness.
+  Two parts and an assembly under `designs/`, from a study of their own,
+  `studies/bowl-sheet/` (`study.json`, `derive.py`, `summary.md`; `make
+  bowl-sheet`, `make bowl-sheet-show`, `make bowl-sheet-variant`), beside
+  the single bowls, which are as they were:
+  - `bowl-sheet`: 3.175 mm sheet, 660.4 x 457.2 mm trimmed (26 x 18 in),
+    six bowls in three columns and two rows at 196.66 x 172.00 mm about the
+    sheet's middle; the same bowl as the single one inside (160 mm at the
+    rim, 20 mm deep, 10° of draft, 10 mm into the floor) with 6 mm at the
+    rim. Its frame: the middle of the bowls in the plane of the flange's
+    underside, Z up; the floors' undersides at Z = -20. 1075.1 cm3, about
+    1.28 kg in acrylic; 381 ml a bowl to the rim. Each bowl is one section
+    turned, set into a hole of the flat sheet, so nothing is cut or joined
+    at a curved face.
+  - `bowl-sheet-mould`: a plate of 710.4 x 507.2 x 38.1 mm with six
+    cavities, built against the sheet's solid with no dimension of it typed
+    in: the space under the sheet, 0.5 % larger, with sixteen vents round
+    the bottom corner of each cavity, a ring channel under each and five
+    straight channels from edge to edge. 11.18 l.
+  - `monitor-with-bowl-sheet`: the sheet over one monitor, its middle over
+    the middle of the lit area, the floors 10 mm above the screen as a
+    placeholder.
+  **What was recommended, and why** (the sheet's README has it): formed
+  into a cavity and not over plugs, because two rows of 160 mm openings on
+  this display are 12 mm apart, a slot no sheet goes into between two
+  plugs and only the top of a wall in a cavity mould; 1/8 in, because the
+  draw is shallow and the load is 3.6 kg with every bowl full; an outline
+  of 26 x 18 in from the 24 x 36 in stock, because the monitor's body is
+  24.0 in long and a sheet of 24 in has nothing to rest on beyond it. The
+  openings are 0.47 mm inside the lit area across the display's height and
+  18.33 mm along its width; the wall between two cavities of a column is
+  6.7 mm at the mould's upper face.
+  Built through `make bowl-sheet`: 8 authored parts, 178 checks, none
+  failed; the project validates with the same two kinds of finding (the
+  mould has no finish). The sheet enlarged by the allowance lies in the
+  mould: lifted 0.05 mm it is 0.0087 mm from it, which is what contact
+  along a wall of 10° gives. A variant with the columns at 175 mm on a
+  length of 24 in was built with `make bowl-sheet-variant` and passes.
+  Nothing was formed or machined, and nothing was sent to Vault.
 - **Procurement.** `assembly/procurement/` has a 37-row stock sheet and 20
   supplementary rows (16 for the existing design, 4 for new design). No stock is
   counted and no quantity is approved. The native BOM audit is folded in: of
@@ -543,6 +587,33 @@ their evidence runs, are in .agents/HISTORY.md.
    - Where the stack sits in the enclosure waits for the monitors' mount
      (item 6): then an assembly that places `monitor-with-bowls` twice in
      the enclosure and a fit check against its 479 solids.
+8. **The bowl sheet in the enclosure (Peter, 2026-12-10).** The sheet and
+   its mould are under `designs/` (current state). In order:
+   - Peter puts `designs/parts/bowl-sheet/part.step` into the Inventor
+     model and tries how the sheet is carried and how high it lies. It
+     reaches Windows in the shared clone once he has committed and pushed
+     and the clones are level. A part designed here is referenced from
+     Inventor as STEP and not converted (`mechanical-cad/docs/direction.md`,
+     "Decided", 2026-10-23); that route has not been tried in his test
+     folder yet, and what goes into Vault is his to say.
+   - Where it belongs, in the frame turned Z up as the mirror of
+     2026-12-08 has it: the sheet's middle on the axis of a monitor's
+     mount, at x 317.5 and 876.3 mm, y 596.9 mm, its length from front to
+     back. So placed, two sheets are 101.6 mm apart, 50.8 mm from the side
+     rails and 228.6 mm from the front and back rails. A flange whose
+     underside is h above the screens (778.64 mm) has its floors h - 20 mm
+     above them; at the height of the platform's underside, 818.16 mm,
+     that is 19.52 mm. The platform that is there spans both monitors.
+   - A changed number is `studies/bowl-sheet/study.json` and
+     `make bowl-sheet`; `make bowl-sheet-show` answers before anything is
+     built.
+   - Before a mould is made: the former (the largest blank, how thick a
+     sheet it heats and from which sides, its table); who machines the
+     mould and from what; the material of the sheet; how clear the floors
+     have to be, which the mould's floor decides; one trial sheet, measured,
+     for the shrinkage allowance and for how much the formed sheet sags.
+   - Whether the single bowls, their frame and the cover sheet (item 7)
+     are still wanted beside this is Peter's to say.
 
 ## Open items
 

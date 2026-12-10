@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "checks": [
+    {"id": "one-solid", "fact": "solids", "equals": 1},
+    {"id": "outer-size", "fact": "extent_mm", "equals": [710.4, 507.2, 38.1], "tolerance": 0.001, "note": "the sheet's trimmed outline and 25 mm all round, and the plate's thickness"},
+    {"id": "upper-face-in-z0-centred", "fact": "bounding_box_min_mm", "equals": [-355.2, -253.6, -38.1], "tolerance": 0.001},
+    {
+      "id": "volume-of-the-plate-less-cavities-vents-and-channels",
+      "fact": "volume_mm3",
+      "min": 11175674.6,
+      "max": 11176751.7,
+      "note": "the plate, less 6 times the space under a bowl enlarged by 0.5 % (406053.52 mm3 each, from the section's first moment), less the vents and channels (between 115198.68 and 115726.67 mm3, from their own dimensions)"
+    },
+    {"id": "cavity-1", "point": [-197.64, -86.4298, -19.8], "is": "empty", "note": "a cavity is 20.100 mm deep"},
+    {"id": "plate-under-cavity-1", "point": [-197.64, -86.4298, -20.4], "is": "material"},
+    {"id": "cavity-2", "point": [0.0, -86.4298, -19.8], "is": "empty"},
+    {"id": "plate-under-cavity-2", "point": [0.0, -86.4298, -20.4], "is": "material"},
+    {"id": "cavity-3", "point": [197.64, -86.4298, -19.8], "is": "empty"},
+    {"id": "plate-under-cavity-3", "point": [197.64, -86.4298, -20.4], "is": "material"},
+    {"id": "cavity-4", "point": [-197.64, 86.4298, -19.8], "is": "empty"},
+    {"id": "plate-under-cavity-4", "point": [-197.64, 86.4298, -20.4], "is": "material"},
+    {"id": "cavity-5", "point": [0.0, 86.4298, -19.8], "is": "empty"},
+    {"id": "plate-under-cavity-5", "point": [0.0, 86.4298, -20.4], "is": "material"},
+    {"id": "cavity-6", "point": [197.64, 86.4298, -19.8], "is": "empty"},
+    {"id": "plate-under-cavity-6", "point": [197.64, 86.4298, -20.4], "is": "material"},
+    {"id": "cavity-wall", "point": [-115.8768, -86.4298, -5.7522], "is": "empty", "note": "at Z = -5.75 the wall of a cavity is 82.063 mm from its axis"},
+    {"id": "plate-behind-the-wall", "point": [-115.2768, -86.4298, -5.7522], "is": "material"},
+    {"id": "upper-face-at-the-edge", "point": [354.2, 252.6, -0.3], "is": "material"},
+    {"id": "nothing-above-the-upper-face", "point": [354.2, 252.6, 0.3], "is": "empty"},
+    {"id": "nothing-beyond-the-edge", "point": [355.5, 0.0, -19.05], "is": "empty"},
+    {"id": "plate-between-two-columns", "point": [-98.82, -86.4298, -0.3], "is": "material"},
+    {"id": "plate-between-two-rows", "point": [-197.64, 0.0, -0.3], "is": "material", "note": "the wall between two cavities is narrowest here"},
+    {"id": "vent", "point": [-124.1372, -71.8092, -21.6], "is": "empty", "note": "a vent is 0.8 mm across where it meets the cavity"},
+    {"id": "plate-beside-the-vent", "point": [-124.3713, -70.6323, -21.6], "is": "material"},
+    {"id": "relief-under-the-vent", "point": [-124.3713, -70.6323, -29.1], "is": "empty", "note": "met from below by a hole of 4 mm that ends 3 mm under the cavity's floor"},
+    {"id": "plate-beside-the-relief", "point": [-124.7225, -68.8668, -29.1], "is": "material"},
+    {"id": "ring-channel", "point": [-128.4019, -57.7505, -36.6], "is": "empty", "note": "a ring under each cavity, through the feet of its vents"},
+    {"id": "plate-above-the-ring-channel", "point": [-128.4019, -57.7505, -34.6], "is": "material"},
+    {"id": "straight-channel", "point": [315.3914, -86.4298, -36.6], "is": "empty", "note": "straight channels through the middles of the cavities, from edge to edge"},
+    {"id": "plate-beside-the-straight-channel", "point": [315.3914, -82.4298, -37.8], "is": "material"},
+    {"id": "nothing-under-the-plate", "point": [315.3914, -82.4298, -38.4], "is": "empty"}
+  ]
+}
