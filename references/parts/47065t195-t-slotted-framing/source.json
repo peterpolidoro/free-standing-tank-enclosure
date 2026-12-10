@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "kind": "part",
+  "key": "47065t195-t-slotted-framing",
+  "name": "47065T195_T-Slotted Framing",
+  "model_state": "[Primary]",
+  "vault": {
+    "vault_id": "28",
+    "master_id": "999700",
+    "version_id": "999701",
+    "version_number": 1,
+    "revision": "0",
+    "lifecycle_state": "Work in Progress",
+    "checkin_date": "2026-12-10T14:36:04.337Z",
+    "path": "$/DATA/COMMON/McMaster/47065T195_T-Slotted Framing.ipt",
+    "native_sha256": "fd59079d7def3ddbd3ea4466cb8a44969d065f41d29fcb8b0962c54270b357f1"
+  },
+  "step": {
+    "sha256": "801c4e4029c2eaed4a6234acfa49399808643f9b281789730c10ab96f31cf472",
+    "data_sha256": "fad6bc032cdd1aec70f50397a76b3a292170eecdb06fd7da99189ae1dcd2e19c",
+    "bytes": 164575,
+    "protocol": "AP242",
+    "length_unit": "in",
+    "header_normalised": true,
+    "received_sha256": null
+  },
+  "export": {
+    "run": "2026-12-10-windows-enclosure-refresh-03",
+    "translator_result": "Successful"
+  },
+  "properties": {
+    "category": "",
+    "description": "",
+    "manufacturer": "",
+    "material": "Generic",
+    "part_number": "47065T195_T-Slotted Framing",
+    "stock_number": "",
+    "title": "Standard",
+    "vendor": "HHMI: JRC - JET"
+  },
+  "bom_structure_default": "Normal",
+  "native": {
+    "length_unit": "in",
+    "extent_mm": [25.4, 49.149, 14.141444127594147],
+    "volume_mm3": 6257.608088355503,
+    "bodies": {
+      "solid_bodies": 1,
+      "visible_solid_bodies": 1,
+      "surface_bodies": 1
+    },
+    "parameter_values": "value is in Inventor's database units (centimetre, radian); value_text is the same value in the parameter's own unit",
+    "parameters": [],
+    "holes": [],
+    "patterns": []
+  },
+  "materials": null
+}

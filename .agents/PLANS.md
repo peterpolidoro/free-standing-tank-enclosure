@@ -13,21 +13,24 @@ their evidence runs, are in .agents/HISTORY.md.
 ## Current state (2026-11-12)
 
 - **CAD snapshot.** `references/` holds the root assembly as Vault has it
-  since 2026-12-08: the root at file-version 999279 (version 7) with the
-  frame at 999291 (version 5), in the layout of `mechanical-cad`: 40 part
-  directories and 7 assembly directories, which flatten to 139
-  occurrences in 16 groups. FreeCAD reconstructs its 483 visible solids,
-  and Inventor's own export of that state has every one of them where
-  these records put it. It was refreshed on 2026-12-07 from file-version
-  991056 (version 5), the snapshot accepted on 2026-10-21, after Peter
-  changed the assembly in Inventor (next work 6): two assemblies at new
-  versions, three parts new, the other 42 files as they were; and again
-  on 2026-12-08 after he changed how the monitors are constrained: the
-  frame alone at a new version, the other 46 files as they were
-  (receipts under
-  `references/receipts/2026-12-07-windows-enclosure-refresh-01/` and
-  `references/receipts/2026-12-08-windows-enclosure-refresh-02/`;
-  .agents/HISTORY.md has both records). Since 2026-11-12 the STEP files are
+  since 2026-12-10: the root at file-version 999679 (version 9), in the
+  layout of `mechanical-cad`: 46 part directories and 7 assembly
+  directories, which flatten to 163 occurrences in 16 groups. FreeCAD
+  reconstructs its 523 visible solids, and Inventor's own export of that
+  state has every one of them where these records put it. It was refreshed
+  on 2026-12-07 from file-version 991056 (version 5), the snapshot accepted
+  on 2026-10-21, after Peter changed the assembly in Inventor (next work
+  6): two assemblies at new versions, three parts new, the other 42 files
+  as they were; again on 2026-12-08 after he changed how the monitors are
+  constrained: the frame alone at a new version; and on 2026-12-10 after
+  he placed the bowl sheets and built what carries them (next work 8):
+  three assemblies and one part at new versions, seven parts new, the tank
+  out of the assembly and its directory removed, the other 42 files as
+  they were (receipts under
+  `references/receipts/2026-12-07-windows-enclosure-refresh-01/`,
+  `references/receipts/2026-12-08-windows-enclosure-refresh-02/` and
+  `references/receipts/2026-12-10-windows-enclosure-refresh-03/`;
+  .agents/HISTORY.md has the three records). Since 2026-11-12 the STEP files are
   AP242 with normalised headers, from the package the Windows exporter wrote
   that day of the same Vault versions (receipt under
   `references/receipts/2026-11-12-windows-package-findings-01/`; the AP214
@@ -542,15 +545,21 @@ their evidence runs, are in .agents/HISTORY.md.
      mount's keys are 2.9 mm inside the rail in the model (316 mm3 a
      mount). His to change in Inventor or to leave; worth a look when
      the parts arrive, since the real mount may stand 2.9 mm higher.
-   Open, for Peter: the mounts' keys; what the platform over the monitors
-   is to be, since the screens lie under it; the three new parts in
-   `finishes.toml`, which has none for them; and the manual, whose
-   published package and whose curated sources (`assembly/build-scope.json`,
-   `instructions.json`, `render.json`) are of the assembly before the
-   changes and still name the tank support frame and the tank that are
-   gone. Nothing under `docs/` was regenerated. Then: the study's
-   assemblies on the mirrored parts, if they are still wanted, and the
-   stack of sheet, frame and bowls (item 7) on the monitors.
+   - **Since 2026-12-10** (item 8): each monitor and its mount stand
+     45.974 mm nearer the middle of the enclosure; the mounts' keys are
+     in the rail as before (the fit check of that day has the same eight
+     interferences, 316 mm3 a mount); the tank support frame is 39.52 mm
+     lower, so its platform lies on the two screens; the monitor, the
+     mount and the bracket have finishes, given for the pictures of that
+     day.
+   Open, for Peter: the mounts' keys; and the manual, whose published
+   package and whose curated sources (`assembly/build-scope.json`,
+   `instructions.json`, `render.json`, and `assembly/materials.json` and
+   the sheets under `assembly/procurement/`) are of the assembly before
+   the changes and still name the tank support frame and the tanks that
+   are gone, and nothing of what was added since. Nothing under `docs/`
+   was regenerated. Then: the study's assemblies on the mirrored parts,
+   if they are still wanted.
 7. **The bowls and their frame (Peter, 2026-11-18).** The concepts are under
    `designs/` (current state). In order:
    - The questions for the researcher, which decide the bowl: which
@@ -587,26 +596,57 @@ their evidence runs, are in .agents/HISTORY.md.
    - Where the stack sits in the enclosure waits for the monitors' mount
      (item 6): then an assembly that places `monitor-with-bowls` twice in
      the enclosure and a fit check against its 479 solids.
-8. **The bowl sheet in the enclosure (Peter, 2026-12-10).** The sheet and
-   its mould are under `designs/` (current state). In order:
-   - Peter puts `designs/parts/bowl-sheet/part.step` into the Inventor
-     model and tries how the sheet is carried and how high it lies. It
-     reaches Windows in the shared clone once he has committed and pushed
-     and the clones are level. A part designed here is referenced from
-     Inventor as STEP and not converted (`mechanical-cad/docs/direction.md`,
-     "Decided", 2026-10-23); that route has not been tried in his test
-     folder yet, and what goes into Vault is his to say.
-   - Where it belongs, in the frame turned Z up as the mirror of
-     2026-12-08 has it: the sheet's middle on the axis of a monitor's
-     mount, at x 317.5 and 876.3 mm, y 596.9 mm, its length from front to
-     back. So placed, two sheets are 101.6 mm apart, 50.8 mm from the side
-     rails and 228.6 mm from the front and back rails. A flange whose
-     underside is h above the screens (778.64 mm) has its floors h - 20 mm
-     above them; at the height of the platform's underside, 818.16 mm,
-     that is 19.52 mm. The platform that is there spans both monitors.
+8. **The bowl sheets in the enclosure (Peter, 2026-12-10).** Peter placed
+   the sheet in Inventor and checked in, and the mirror was refreshed the
+   same day (the record is in .agents/HISTORY.md). What it shows, in the
+   frame turned Z up:
+   - **How it came in**: converted into a native part, `bowls.ipt`, as
+     the monitor was, not referenced as STEP. Mirrored as
+     `references/parts/bowls`: one solid, 58 faces, the designed sheet's
+     volume to 4 parts in 10^12. The rule of 2026-10-23 for a part
+     designed here says referenced; whether this is a second exception or
+     to be changed is Peter's to say, and the part in Vault no longer
+     follows `designs/parts/bowl-sheet` when that changes.
+   - **Where the sheets are**: two, in the tank support frame, flanges'
+     undersides at 851.66 mm, the bowls' floors' undersides at 831.66 mm:
+     **53.02 mm above the screens** (778.64), which is 12.7 mm of clear
+     platform, lying on the screens, and 40.32 mm of air. The middle of
+     each sheet's six bowls is over the middle of its monitor's mounting
+     holes within 0.13 mm across and 0.2 mm along, so the openings are
+     inside the lit area as the study has them. The sheets are 9.4 mm
+     apart; the monitors 121.84 mm.
+   - **What carries them**, all new in the tank support frame: two long
+     rails (1 in profile, 1079.5 mm) on four posts (127 mm) at the
+     monitors' ends, a short rail (660.4 mm) between the two sheets, and
+     eight `47065T195` pieces on the long rails, four under each sheet.
+     The tank is gone. In the frame, four `3136N158` plates replace four
+     corner extrusions.
+   - **The fit check** (`make fit KEY=tank-support-frame
+     SUBJECT='bowls:1,bowls:2'`): each sheet touches its four `47065T195`
+     pieces, is 0.44 mm from each long rail, and **shares 29 mm3 with the
+     short rail**, whose slot its edge enters by 8 mm. The whole tank
+     support frame against the rest of the enclosure: nothing interferes;
+     the platform touches both monitors. Inventor: 372 constraints, all
+     healthy; each sheet held by three, no degree of freedom left.
+   - **Pictures for the researcher**, made that day for her word on where
+     the bowls, the monitors and the frame that carries them are: in the
+     ignored `.cache/pictures/2026-12-10-for-the-researcher/`, with a
+     note of what each shows and how it was made. Blender through
+     `mechanical-docs`' `still.py` on two scenes cut down from the
+     flattened one (without the panels; and the sheets, the monitors and
+     their carriers alone), and a section to scale with five dimensions.
+     The lit area of each display is drawn into them as a blue plate,
+     which is no part of the assembly, and the clear parts are drawn
+     thinner than `finishes.toml` has them.
+   Open, in order:
+   - The researcher's word on the placement, 53 mm from screen to bowl
+     among it.
+   - For Peter: the sheet's edge in the short rail's slot (29 mm3 each);
+     whether the platform is to lie on the screens; converted or
+     referenced, above.
    - A changed number is `studies/bowl-sheet/study.json` and
-     `make bowl-sheet`; `make bowl-sheet-show` answers before anything is
-     built.
+     `make bowl-sheet`; the part in Vault is then converted again by
+     hand, and the mirror refreshed.
    - Before a mould is made: the former (the largest blank, how thick a
      sheet it heats and from which sides, its table); who machines the
      mould and from what; the material of the sheet; how clear the floors
@@ -619,7 +659,7 @@ their evidence runs, are in .agents/HISTORY.md.
 
 For Peter to settle:
 
-- The finishes (`finishes.toml`, a draft of 2026-11-19): the twelve parts
+- The finishes (`finishes.toml`, a draft of 2026-11-19): the eleven parts
   without one, the panels first, since they are most of what a picture of
   the closed enclosure shows; whether zinc is right for the two framing
   parts CAD claims it for; the colours. And whether the manual is to be
@@ -667,13 +707,14 @@ For Peter to settle:
   sub-assembly too; the earlier script builds a document of the root only
   (checked by solid count, volume and bounds) and nothing reads its output.
   Remove it, or keep it?
-- The intended tank configuration. Since 2026-12-07 the CAD has one tank,
-  in the one tank support frame that is left; Peter took out the other
-  frame and the two tanks that stood at one place. Whether that is the
+- The intended tank configuration. Since 2026-12-10 the CAD has no tank:
+  the one tank support frame that is left carries the two bowl sheets
+  over its platform. Peter took out the other frame and two tanks on
+  2026-12-07 and the last tank on 2026-12-10. Whether that is the
   configuration to build is his.
-- The monitors' height: the screens are at 778.64 mm in the assembly of
-  2026-12-07 and of 2026-12-08, 39.52 mm under the tank platform, whose
-  top is at 830.86 mm.
+- The monitors' height: the screens are at 778.64 mm in the assembly
+  since 2026-12-07. Since 2026-12-10 the tank platform lies on them, its
+  top at 791.34 mm, and the bowls' floors are 53.02 mm above them.
   The 584.16 mm instructed in October was the top of the lower tank where
   it then stood.
 - Curating `assembly/materials.json`.

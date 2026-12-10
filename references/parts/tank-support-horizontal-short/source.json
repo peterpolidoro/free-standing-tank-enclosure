@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "kind": "part",
+  "key": "tank-support-horizontal-short",
+  "name": "TANK SUPPORT HORIZONTAL SHORT",
+  "model_state": "[Primary]",
+  "vault": {
+    "vault_id": "28",
+    "master_id": "999684",
+    "version_id": "999685",
+    "version_number": 1,
+    "revision": "0",
+    "lifecycle_state": "Work in Progress",
+    "checkin_date": "2026-12-10T14:36:02.983Z",
+    "path": "$/DATA/PROJECTS/_PROJECTS BY LAB/SCHULZE (LAB)/ENCLOSURE/TANK SUPPORT HORIZONTAL SHORT.ipt",
+    "native_sha256": "2c917e03b7185e002a68d2eb19eadd81dce105e076e9431068a025ce2fd5d7b8"
+  },
+  "step": {
+    "sha256": "5aefb75e7cb3e3621a2667cbc2f1e951790fc4c62ab827ead5fe15cf136a217f",
+    "data_sha256": "f587d54fec02c4fc9ed30ddf237103bdf53312782d6ba9d4f7fcd91a8bd20e77",
+    "bytes": 339446,
+    "protocol": "AP242",
+    "length_unit": "in",
+    "header_normalised": true,
+    "received_sha256": null
+  },
+  "export": {
+    "run": "2026-12-10-windows-enclosure-refresh-03",
+    "translator_result": "Successful"
+  },
+  "properties": {
+    "category": "",
+    "description": "",
+    "manufacturer": "",
+    "material": "Generic",
+    "part_number": "TANK SUPPORT HORIZONTAL SHORT",
+    "stock_number": "",
+    "title": "Standard",
+    "vendor": "HHMI: JRC - JET"
+  },
+  "bom_structure_default": "Normal",
+  "native": {
+    "length_unit": "in",
+    "extent_mm": [25.4, 25.4, 660.3999999999999],
+    "volume_mm3": 199511.75230368658,
+    "bodies": {
+      "solid_bodies": 1,
+      "visible_solid_bodies": 1,
+      "surface_bodies": 1
+    },
+    "parameter_values": "value is in Inventor's database units (centimetre, radian); value_text is the same value in the parameter's own unit",
+    "parameters": [
+      {
+        "name": "d0",
+        "kind": "model",
+        "expression": "25 in",
+        "units": "in",
+        "value": 63.5,
+        "value_text": "25.000 in",
+        "comment": "",
+        "is_key": false,
+        "exposed_as_property": false
+      },
+      {
+        "name": "d1",
+        "kind": "model",
+        "expression": "0.00 rad",
+        "units": "rad",
+        "value": 0.0,
+        "value_text": "0.00 rad",
+        "comment": "",
+        "is_key": false,
+        "exposed_as_property": false
+      }
+    ],
+    "holes": [],
+    "patterns": []
+  },
+  "materials": null
+}

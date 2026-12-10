@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "key": "47065t195-t-slotted-framing",
+  "step": {
+    "sha256": "801c4e4029c2eaed4a6234acfa49399808643f9b281789730c10ab96f31cf472",
+    "data_sha256": "fad6bc032cdd1aec70f50397a76b3a292170eecdb06fd7da99189ae1dcd2e19c"
+  },
+  "tool": {
+    "name": "FreeCAD",
+    "version": "1.1.3",
+    "kernel": "OpenCASCADE",
+    "kernel_version": "7.9.3",
+    "integration": {
+      "method": "adaptive",
+      "relative_tolerance": 1e-07,
+      "bindings": "OCP",
+      "bindings_version": "7.9.3.1"
+    }
+  },
+  "length_unit_declared": "in",
+  "valid": true,
+  "solids": 1,
+  "shells": 1,
+  "faces": 24,
+  "volume_mm3": 6257.710573100169,
+  "area_mm2": 3576.044389403258,
+  "center_of_mass_mm": [2.6364873406514298e-05, 0.9473556997163066, -0.03479990801247292],
+  "bounding_box_mm": {
+    "min": [-12.7, -24.5745, -6.896100100000001],
+    "max": [12.7, 24.5745, 6.896100000000001]
+  }
+}

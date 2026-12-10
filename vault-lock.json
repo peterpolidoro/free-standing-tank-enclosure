@@ -13,6 +13,39 @@
       "step_data_sha256": "2a77cde276ecc470c016567fc64c2568872d206c0f897b4e8aca3814c435c269"
     },
     {
+      "key": "3136n158-t-slotted-framing",
+      "path": "references/parts/3136n158-t-slotted-framing",
+      "kind": "part",
+      "model_state": "[Primary]",
+      "master_id": "999672",
+      "version_id": "999673",
+      "native_sha256": "ce73a6ba7f277e11af1148180533818511f42f59480ea717611bff958b050675",
+      "step_sha256": "6964546580898bc5b2842c54ee3c4e5208fe210cbf3ad741275850aa60d42701",
+      "step_data_sha256": "3b6e5dc4c3b1fbf34bc16a360df8323b7e075ffba9f6d4e7f0cdcb57d51efcb8"
+    },
+    {
+      "key": "47065t195-t-slotted-framing",
+      "path": "references/parts/47065t195-t-slotted-framing",
+      "kind": "part",
+      "model_state": "[Primary]",
+      "master_id": "999700",
+      "version_id": "999701",
+      "native_sha256": "fd59079d7def3ddbd3ea4466cb8a44969d065f41d29fcb8b0962c54270b357f1",
+      "step_sha256": "801c4e4029c2eaed4a6234acfa49399808643f9b281789730c10ab96f31cf472",
+      "step_data_sha256": "fad6bc032cdd1aec70f50397a76b3a292170eecdb06fd7da99189ae1dcd2e19c"
+    },
+    {
+      "key": "47065t236-silver-corner-bracket",
+      "path": "references/parts/47065t236-silver-corner-bracket",
+      "kind": "part",
+      "model_state": "[Primary]",
+      "master_id": "866640",
+      "version_id": "877988",
+      "native_sha256": "5c711b370ed4f6fabe2d7e298505edb00875dec6cc3adc6a8ec073ed876f9218",
+      "step_sha256": "d655a94d2444fb5b5290ec3d9853fd6a48ae6f49c2f30ab8d2be9ebe1a9e7cfa",
+      "step_data_sha256": "879abaf472775f2addf233e17dc8f6a673dabd2af4ba72a7da81b658e8e5bb53"
+    },
+    {
       "key": "47065t271-aluminum-t-slotted-framing-extrusion",
       "path": "references/parts/47065t271-aluminum-t-slotted-framing-extrusion",
       "kind": "part",
@@ -33,6 +66,17 @@
       "native_sha256": "ada8e7ce36341d114fda0cd037691d27aa3d390fa49d6aa911a7d2d7338788ab",
       "step_sha256": "35a1ba66ba0e8c4e7462496c56a4e442fa647fb1b548774f6c12c59eedc3dbde",
       "step_data_sha256": "6f034f955886062c731f84a600bb8a6cf9e3ee47de2786aa2cc5c1a5e1e33c52"
+    },
+    {
+      "key": "bowls",
+      "path": "references/parts/bowls",
+      "kind": "part",
+      "model_state": "[Primary]",
+      "master_id": "999688",
+      "version_id": "999689",
+      "native_sha256": "8818587f1ea0bdb9755f6e62dfc5bdcdc8071696343ed75625855d77090dda99",
+      "step_sha256": "f0686ca19e8c6e25e4ce33df8ae74e827ce99b4c86610bfaf772987392469b41",
+      "step_data_sha256": "915d8c45bbc633c228970c0a80fd12ded788bcf959e044d5593cb3f3d595afc1"
     },
     {
       "key": "camera-frame",
@@ -117,8 +161,8 @@
       "kind": "assembly",
       "model_state": "[Primary]",
       "master_id": "988153",
-      "version_id": "999279",
-      "native_sha256": "1ae5be52d66b619ab5db46104594faee104a2e401df9e4125eecd72a2e2d66ea",
+      "version_id": "999679",
+      "native_sha256": "5e537bd9a96934cd736b638012541c3e71e11626ec11a575fd430a64221c4c45",
       "step_sha256": null,
       "step_data_sha256": null
     },
@@ -128,8 +172,8 @@
       "kind": "assembly",
       "model_state": "[Primary]",
       "master_id": "990153",
-      "version_id": "999291",
-      "native_sha256": "1fdf752698f19d0618f8140ff1d99ee837579bb22cb1a36a2582e950db33fda6",
+      "version_id": "999681",
+      "native_sha256": "958b6344e94838f07f7421b1128d007a5e96e7ee653e5e4fd7b8bb1322197331",
       "step_sha256": null,
       "step_data_sha256": null
     },
@@ -343,17 +387,6 @@
       "step_data_sha256": "6cc65e213c0b6adce765a28c65f12183dcf6d3f3b08f0392068b77646688ffb3"
     },
     {
-      "key": "shulze-2w-353-tank",
-      "path": "references/parts/shulze-2w-353-tank",
-      "kind": "part",
-      "model_state": "[Primary]",
-      "master_id": "953935",
-      "version_id": "953936",
-      "native_sha256": "0bfacba4bd4f0910aa8c6503510ab27fca5b10db96dcb863839877f46c15312f",
-      "step_sha256": "3e8f1558609e06e77125934fc579e0cfd36520bab31fa3c5c50a9ba28330ffd9",
-      "step_data_sha256": "41fb9f7741551d3cc9d9b0e8269cc29c4bedc1e6ef66836df55c87758f28995f"
-    },
-    {
       "key": "sllb-enclosure-15in-47065t808-t-slotted-framing",
       "path": "references/parts/sllb-enclosure-15in-47065t808-t-slotted-framing",
       "kind": "part",
@@ -469,10 +502,32 @@
       "kind": "assembly",
       "model_state": "[Primary]",
       "master_id": "988145",
-      "version_id": "990179",
-      "native_sha256": "907e3d488ac69be2cf0ee1366e8eee4ba2c061c4ee179678d6dc22a063a75215",
+      "version_id": "999680",
+      "native_sha256": "1ec3f7b6646b947095ad479eccd86de65b2d171ad10029f473035691fc64fa8a",
       "step_sha256": null,
       "step_data_sha256": null
+    },
+    {
+      "key": "tank-support-horizontal-long",
+      "path": "references/parts/tank-support-horizontal-long",
+      "kind": "part",
+      "model_state": "[Primary]",
+      "master_id": "999692",
+      "version_id": "999693",
+      "native_sha256": "50117b3a0202750b130a18ae034035f62bed8335d9bd94f801d8849e5c97fe49",
+      "step_sha256": "906c26cdfdb2d9e7aec44fe1a797ec38beb114b15d3f8338eb8e484978af5c51",
+      "step_data_sha256": "9b1bf8935d2529d5054d2194169a0a52b31f6cfb8456a4c3716c55b666a4f301"
+    },
+    {
+      "key": "tank-support-horizontal-short",
+      "path": "references/parts/tank-support-horizontal-short",
+      "kind": "part",
+      "model_state": "[Primary]",
+      "master_id": "999684",
+      "version_id": "999685",
+      "native_sha256": "2c917e03b7185e002a68d2eb19eadd81dce105e076e9431068a025ce2fd5d7b8",
+      "step_sha256": "5aefb75e7cb3e3621a2667cbc2f1e951790fc4c62ab827ead5fe15cf136a217f",
+      "step_data_sha256": "f587d54fec02c4fc9ed30ddf237103bdf53312782d6ba9d4f7fcd91a8bd20e77"
     },
     {
       "key": "tank-support-platform",
@@ -484,6 +539,17 @@
       "native_sha256": "29926b44e4a11b557c0e6f2da0195b7421a1fda6f5a50871850ab0c1aa796e0e",
       "step_sha256": "1b2f93803e00c60f96877b5412a9ad2ff835076ee3a6d16558d59467a681248a",
       "step_data_sha256": "e1290d1bbb161c9c366e6517c3d6cf50fd380bb7d4520fed5b0d103f5e2b19e7"
+    },
+    {
+      "key": "tank-support-vertical",
+      "path": "references/parts/tank-support-vertical",
+      "kind": "part",
+      "model_state": "[Primary]",
+      "master_id": "999696",
+      "version_id": "999697",
+      "native_sha256": "4165203ee1931cde0e829ef0a1e2df38c4205f4898d921daf892714b64b48c4a",
+      "step_sha256": "6b8066fe60b38e773593311989f91924a9e4f36809ce580cbb40e96a6fecb71c",
+      "step_data_sha256": "9eba83ac566a5a597e4ed617c29dffe6514312e46986cf9cfdf9717e830a41bf"
     },
     {
       "key": "toggle-clamp-assembly",
@@ -513,8 +579,8 @@
       "kind": "part",
       "model_state": "[Primary]",
       "master_id": "988137",
-      "version_id": "990174",
-      "native_sha256": "4c7b6978287d0174ed8bfd880283fde29fbe4e251d76de6eea7e3b002a496c13",
+      "version_id": "999655",
+      "native_sha256": "d4db381466be07cafc59e7a2229893f3a442322b50e8e67cd0edc2df5a2c9f39",
       "step_sha256": "ad67f4ed501d53218e9d2e102eee852705aebb04e3f67a78dd7b453de704ca4a",
       "step_data_sha256": "588ad20128c0a8e46177223fa2512815491d16ded1ee2e1a226947e5baa80642"
     }

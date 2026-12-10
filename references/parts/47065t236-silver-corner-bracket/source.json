@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "kind": "part",
+  "key": "47065t236-silver-corner-bracket",
+  "name": "47065T236_Silver Corner Bracket",
+  "model_state": "[Primary]",
+  "vault": {
+    "vault_id": "28",
+    "master_id": "866640",
+    "version_id": "877988",
+    "version_number": 2,
+    "revision": "0",
+    "lifecycle_state": "Work in Progress",
+    "checkin_date": "2022-10-24T21:12:18.297Z",
+    "path": "$/DATA/COMMON/McMaster/47065T236_Silver Corner Bracket.ipt",
+    "native_sha256": "5c711b370ed4f6fabe2d7e298505edb00875dec6cc3adc6a8ec073ed876f9218"
+  },
+  "step": {
+    "sha256": "d655a94d2444fb5b5290ec3d9853fd6a48ae6f49c2f30ab8d2be9ebe1a9e7cfa",
+    "data_sha256": "879abaf472775f2addf233e17dc8f6a673dabd2af4ba72a7da81b658e8e5bb53",
+    "bytes": 19155,
+    "protocol": "AP242",
+    "length_unit": "in",
+    "header_normalised": true,
+    "received_sha256": null
+  },
+  "export": {
+    "run": "2026-12-10-windows-enclosure-refresh-03",
+    "translator_result": "Successful"
+  },
+  "properties": {
+    "category": "",
+    "description": "",
+    "manufacturer": "",
+    "material": "Generic",
+    "part_number": "",
+    "stock_number": "",
+    "title": "Standard",
+    "vendor": "HHMI: JRC - jET"
+  },
+  "bom_structure_default": "Normal",
+  "native": {
+    "length_unit": "in",
+    "extent_mm": [25.4, 25.400000000000006, 22.225],
+    "volume_mm3": 4333.0102182831115,
+    "bodies": {
+      "solid_bodies": 1,
+      "visible_solid_bodies": 1,
+      "surface_bodies": 1
+    },
+    "parameter_values": "value is in Inventor's database units (centimetre, radian); value_text is the same value in the parameter's own unit",
+    "parameters": [],
+    "holes": [],
+    "patterns": []
+  },
+  "materials": null
+}

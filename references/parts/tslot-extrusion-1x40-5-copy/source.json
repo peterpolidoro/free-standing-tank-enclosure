@@ -7,13 +7,13 @@
   "vault": {
     "vault_id": "28",
     "master_id": "988137",
-    "version_id": "990174",
-    "version_number": 3,
+    "version_id": "999655",
+    "version_number": 4,
     "revision": "0",
     "lifecycle_state": "Work in Progress",
-    "checkin_date": "2026-09-02T19:15:46.293Z",
+    "checkin_date": "2026-12-09T18:36:20.863Z",
     "path": "$/DATA/PROJECTS/_PROJECTS BY LAB/SCHULZE (LAB)/ENCLOSURE/TSLOT EXTRUSION 1X40.5 copy.ipt",
-    "native_sha256": "4c7b6978287d0174ed8bfd880283fde29fbe4e251d76de6eea7e3b002a496c13"
+    "native_sha256": "d4db381466be07cafc59e7a2229893f3a442322b50e8e67cd0edc2df5a2c9f39"
   },
   "step": {
     "sha256": "ad67f4ed501d53218e9d2e102eee852705aebb04e3f67a78dd7b453de704ca4a",
@@ -25,7 +25,7 @@
     "received_sha256": null
   },
   "export": {
-    "run": "2026-11-12-windows-package-findings-01",
+    "run": "2026-12-10-windows-enclosure-refresh-03",
     "translator_result": "Successful"
   },
   "properties": {

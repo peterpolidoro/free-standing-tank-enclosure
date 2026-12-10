@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "kind": "part",
+  "key": "bowls",
+  "name": "bowls",
+  "model_state": "[Primary]",
+  "vault": {
+    "vault_id": "28",
+    "master_id": "999688",
+    "version_id": "999689",
+    "version_number": 1,
+    "revision": "0",
+    "lifecycle_state": "Work in Progress",
+    "checkin_date": "2026-12-10T14:36:03.46Z",
+    "path": "$/DATA/PROJECTS/_PROJECTS BY LAB/SCHULZE (LAB)/ENCLOSURE/bowls.ipt",
+    "native_sha256": "8818587f1ea0bdb9755f6e62dfc5bdcdc8071696343ed75625855d77090dda99"
+  },
+  "step": {
+    "sha256": "f0686ca19e8c6e25e4ce33df8ae74e827ce99b4c86610bfaf772987392469b41",
+    "data_sha256": "915d8c45bbc633c228970c0a80fd12ded788bcf959e044d5593cb3f3d595afc1",
+    "bytes": 72825,
+    "protocol": "AP242",
+    "length_unit": "mm",
+    "header_normalised": true,
+    "received_sha256": null
+  },
+  "export": {
+    "run": "2026-12-10-windows-enclosure-refresh-03",
+    "translator_result": "Successful"
+  },
+  "properties": {
+    "category": "",
+    "description": "",
+    "manufacturer": "",
+    "material": "Generic",
+    "part_number": "part",
+    "stock_number": "",
+    "title": "Standard",
+    "vendor": "HHMI: JRC - JET"
+  },
+  "bom_structure_default": "Normal",
+  "native": {
+    "length_unit": "mm",
+    "extent_mm": [660.4000000000001, 457.20000000000005, 23.174999999999997],
+    "volume_mm3": 1075094.1030926683,
+    "bodies": {
+      "solid_bodies": 1,
+      "visible_solid_bodies": 1,
+      "surface_bodies": 1
+    },
+    "parameter_values": "value is in Inventor's database units (centimetre, radian); value_text is the same value in the parameter's own unit",
+    "parameters": [],
+    "holes": [],
+    "patterns": []
+  },
+  "materials": null
+}

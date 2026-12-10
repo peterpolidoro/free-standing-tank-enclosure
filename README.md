@@ -28,20 +28,25 @@ and two tanks are out of it, and four rails with what stands on them were
 moved. It was refreshed again on 2026-12-08, after the frame sub-assembly
 was checked in once more (its version 5, file-version 999291; the root's
 version is the same): each monitor now sits on its mount by its mounting
-holes, turned half a turn in its own plane.
+holes, turned half a turn in its own plane. A third refresh on 2026-12-10
+brought file-version 999679 (version 9) with 52 dependency versions: two
+[bowl sheets](#six-bowls-formed-in-one-sheet-concept) lie over the monitors
+on a raised frame of new rails in the tank support frame, the last tank is
+out of the assembly, the monitors stand 45.97 mm nearer each other, and the
+tank support frame is 39.52 mm lower, its platform on the screens.
 
-The snapshot is kept under `references/`, one directory per Vault file: 40
+The snapshot is kept under `references/`, one directory per Vault file: 46
 parts, each with its STEP file, what Vault and Inventor said about it and what
 FreeCAD measures of it, and 7 assemblies, each listing its direct children and
-where they sit. Flattened, they place 139 occurrences. After each of the two
+where they sit. Flattened, they place 163 occurrences. After each of the three
 refreshes the placements were checked against Inventor's own export of the
-whole assembly: each of its 483 visible solids is where these records put
-it, within 1e-10 mm. The snapshot of 2026-10-21 was accepted after a FreeCAD
+whole assembly: on 2026-12-10 each of its 523 visible solids is where these
+records put it, within 1e-10 mm. The snapshot of 2026-10-21 was accepted after a FreeCAD
 reconstruction reproduced the solids, the volume and the bounds of the full
 assembly export; the gap between native and exported body counts was hidden
 geometry, and the large volume differences were Inventor's default-accuracy
 measurements; see the [review](validation/2026-10-21-pilot-02-review.md). The
-part files total 26.71 MiB, the largest 6.31 MiB.
+part files total 28.03 MiB, the largest 6.31 MiB.
 
 **The manual below and the survey are of the assembly before those changes**:
 the published package, its step order and the sheets under `assembly/` still
@@ -57,7 +62,7 @@ part files and manifests under `references/` stay the source.
 
 A [dimensional survey](validation/2026-10-22-reference-survey.md) of the
 snapshot of 2026-10-21 flagged two coincident tank instances; both are out of
-the assembly since 2026-12-07, and one tank is left.
+the assembly since 2026-12-07, and the tank that was left since 2026-12-10.
 
 ## Visual assembly manual
 
@@ -153,6 +158,15 @@ builds and checks everything.
 its script. The two STEP files are `designs/parts/bowl-sheet/part.step` and
 `designs/parts/bowl-sheet-mould/part.step`. Drawn to try spacings with in
 the enclosure's model; nothing is released and nothing has been made.
+
+**The sheet is in the Vault assembly since 2026-12-10**, as a native part
+converted in Inventor from this STEP file (`bowls.ipt`, mirrored under
+`references/parts/bowls/`: the same solid, to 4 parts in 10^12 of its
+volume), placed twice. Each sheet has the middle of its six bowls over the
+middle of a monitor's mounting holes, within 0.2 mm, which is the middle of
+the lit area. The undersides of the bowls' floors are 53.0 mm above the
+screens: 12.7 mm of clear platform, which lies on the screens, and 40.3 mm
+of air. The two sheets are 9.4 mm apart with a rail between them.
 
 ## The Inventor requirement
 

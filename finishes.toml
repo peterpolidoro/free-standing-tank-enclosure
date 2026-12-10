@@ -46,6 +46,11 @@ roughness = 0.08
 opacity = 0.25
 note = "the bowls: the brief says clear, the material is not chosen"
 
+[finishes.monitor-black]
+color = "#18181a"
+roughness = 0.35
+note = "the monitors, for a picture: a dark body and a dark screen that is off; the monitor's colour is in no record"
+
 [finishes.envelope]
 color = "#6fa3e0"
 roughness = 0.6
@@ -87,19 +92,35 @@ toggle-clamp-mount = "black-abs"
 # natural rubber by name
 mcmaster-9378k24-natural-rubber-vibration-damping-sandwich-mount = "black-rubber"
 # CAD claims clear acrylic; the cover sheet is a stand-in for an acrylic sheet
-shulze-2w-353-tank = "clear-acrylic"
 tank-support-platform = "clear-acrylic"
 display-cover-sheet = "clear-acrylic"
 bowl = "clear-plastic"
 # Peter named acrylic for the sheet the bowls are formed in (2026-12-10); the material is not chosen
 bowl-sheet = "clear-acrylic"
+# the same sheet as Vault holds it since 2026-12-10, converted from the designed part's STEP file
+bowls = "clear-acrylic"
+# "Generic" in CAD; the three lengths that carry the sheets have the 1 in T-slotted profile, by their section
+tank-support-horizontal-long = "aluminium"
+tank-support-horizontal-short = "aluminium"
+tank-support-vertical = "aluminium"
+# "Generic" in CAD; named a silver corner bracket
+47065t236-silver-corner-bracket = "aluminium"
+
+# For the pictures of 2026-12-10, which go to the researcher (Peter was told: the monitors black, the metal parts
+# as metal, and did not say otherwise). No record says what these look like; nobody has looked at the parts.
+monitor-aw2725q = "monitor-black"
+aw2725q-monitor = "monitor-black"
+47065t915-t-slotted-framing = "aluminium"
+3136n152-t-slotted-framing = "aluminium"
+3136n158-t-slotted-framing = "aluminium"
+47065t195-t-slotted-framing = "aluminium"
+t-slot-corner-47065t242 = "aluminium"
 aw2725q-nominal-envelope = "envelope"
 
 # Without a finish, because no record says what they look like:
 #   enclosure-panel, enclosure-top-panel      aluminium composite by CAD's claim; the colour of its faces is not recorded
 #   holkie-leveling-caster, mcmaster-1950a67-unthreaded-hole-pull-handle, mcmaster-47065t245,
 #   mcmaster-5004a11-compact-hold-down-toggle-clamp, mcmaster-5972k164-ball-bearing,
-#   mcmaster-9293k121-constant-force-spring, t-slot-corner-47065t242      "Generic" in CAD
-#   aw2725q-monitor                           the monitor's colour is not in its drawing
+#   mcmaster-9293k121-constant-force-spring   "Generic" in CAD
 #   bowl-forming-plug, bowl-frame             materials not chosen (studies/bowls)
 #   bowl-sheet-mould                          material not chosen (studies/bowl-sheet)

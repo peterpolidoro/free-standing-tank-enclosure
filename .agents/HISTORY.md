@@ -458,3 +458,38 @@ mirror was refreshed the same day: a read-only task for the Windows agent, compa
   to 76, mate 59 to 61): for each monitor a flush of two origin planes became a mate, which is the half turn,
   and a pair of origin planes was replaced by a point of the monitor on a line of the mount, which is the
   5.475 mm. The six constraints that hold the mounts on the rail are the same.
+
+## The third refresh: the bowl sheets over the monitors (2026-12-10)
+
+Peter placed the bowl sheet in Inventor, built what carries it and checked in, and the mirror was refreshed the
+same day: a read-only task for the Windows agent, compared with its delivery of 2026-12-08; the delivery reviewed
+on Linux (36 checks, none failed; nothing was written to Vault: 5 sign-ins, 246 GET, 53 downloads), and the
+package imported as run `2026-12-10-windows-enclosure-refresh-03`.
+
+- Vault: the root at version 9 (file-version 999679, checked in 2026-12-10T14:37:21Z; version 8 between); the
+  frame at version 7 (999681), the tank support frame at version 5 (999680), `TSLOT EXTRUSION 1X40.5 copy.ipt`
+  at version 4 (999655) with the same shape; the other 43 files as they were; nothing checked out. Seven files
+  new, all native parts: `bowls.ipt` (the bowl sheet, converted from `designs/parts/bowl-sheet/part.step`; no
+  STEP file of it is in Vault), three `TANK SUPPORT` rails, and three McMaster parts (`47065T195`, `47065T236`,
+  `3136N158`). One file gone from the closure: the tank. 53 files with the root, 47 before.
+- The import, with `--remove-missing`, the first time a file had left: three assemblies and one part updated,
+  seven parts new and measured, `references/parts/shulze-2w-353-tank` removed, 42 directories unchanged.
+  `sync-status` before the import: 42 in sync, 4 newer in Vault, 7 new in Vault, 1 no longer in the closure.
+  The tank's line went from `finishes.toml`, which the validator held against the project; the new parts, the
+  monitor, its mount and the two brackets got finishes for the pictures.
+- What changed: 29 occurrences new, 5 gone, 28 moved, none turned; 178 with the sub-assemblies, 154 before.
+  Each monitor with its mount 45.974 mm towards the other; two 44 in rails of the frame and the tank support
+  frame on them 39.52 mm down, so the platform lies on the screens; in the tank support frame two long rails
+  on four posts, a short rail and eight `47065T195` pieces, which carry the two sheets, and the tank out; in
+  the frame four `3136N158` plates for four `47065T271` extrusions.
+- Checked: the project validates; the assembly built from the records is Inventor's own STEP export of that
+  state, 523 of 523 solids within 6.2e-11 mm; the mirrored sheet is the designed one (one solid, 58 faces, the
+  volume to 4 parts in 10^12). The bowls' floors are 53.02 mm above the screens, and each sheet's middle is
+  over its monitor's mounting holes within 0.2 mm. Fit: each sheet touches its four carriers and shares 29 mm3
+  with the short rail, whose slot its edge enters; the tank support frame interferes with nothing else and its
+  platform touches both monitors; the mounts' keys are in their rail as before.
+- The constraints, read in Inventor on the Windows side: 372 in the seven assembly documents (306 before), no
+  joint, none suppressed, none unhealthy; each sheet held by three in the tank support frame, with no degree
+  of freedom left and not grounded.
+- Pictures for the researcher were drawn from this state with Blender and are in the ignored
+  `.cache/pictures/2026-12-10-for-the-researcher/`.

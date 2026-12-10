@@ -7,16 +7,16 @@
   "vault": {
     "vault_id": "28",
     "master_id": "988145",
-    "version_id": "990179",
-    "version_number": 3,
+    "version_id": "999680",
+    "version_number": 5,
     "revision": "0",
     "lifecycle_state": "Work in Progress",
-    "checkin_date": "2026-09-02T19:15:47.6Z",
+    "checkin_date": "2026-12-10T14:36:05.453Z",
     "path": "$/DATA/PROJECTS/_PROJECTS BY LAB/SCHULZE (LAB)/ENCLOSURE/TANK SUPPORT FRAME.iam",
-    "native_sha256": "907e3d488ac69be2cf0ee1366e8eee4ba2c061c4ee179678d6dc22a063a75215"
+    "native_sha256": "1ec3f7b6646b947095ad479eccd86de65b2d171ad10029f473035691fc64fa8a"
   },
   "export": {
-    "run": "2026-12-07-windows-enclosure-refresh-01"
+    "run": "2026-12-10-windows-enclosure-refresh-03"
   },
   "properties": {
     "category": "",
@@ -31,7 +31,7 @@
   "native": {
     "length_unit": "in",
     "instances_in_export": 1,
-    "children": 22,
+    "children": 46,
     "design_view_representation": "[Primary]",
     "positional_representation": "[Primary]",
     "level_of_detail": "[Primary]"

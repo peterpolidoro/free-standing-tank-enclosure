@@ -7,16 +7,16 @@
   "vault": {
     "vault_id": "28",
     "master_id": "988153",
-    "version_id": "999279",
-    "version_number": 7,
+    "version_id": "999679",
+    "version_number": 9,
     "revision": "0",
     "lifecycle_state": "Work in Progress",
-    "checkin_date": "2026-12-07T18:29:07.657Z",
+    "checkin_date": "2026-12-10T14:37:21.187Z",
     "path": "$/DATA/PROJECTS/_PROJECTS BY LAB/SCHULZE (LAB)/ENCLOSURE/Free Standing Enclosure.iam",
-    "native_sha256": "1ae5be52d66b619ab5db46104594faee104a2e401df9e4125eecd72a2e2d66ea"
+    "native_sha256": "5e537bd9a96934cd736b638012541c3e71e11626ec11a575fd430a64221c4c45"
   },
   "export": {
-    "run": "2026-12-07-windows-enclosure-refresh-01"
+    "run": "2026-12-10-windows-enclosure-refresh-03"
   },
   "properties": {
     "category": "",

@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "kind": "part",
+  "key": "3136n158-t-slotted-framing",
+  "name": "3136N158_T-Slotted Framing",
+  "model_state": "[Primary]",
+  "vault": {
+    "vault_id": "28",
+    "master_id": "999672",
+    "version_id": "999673",
+    "version_number": 1,
+    "revision": "0",
+    "lifecycle_state": "Work in Progress",
+    "checkin_date": "2026-12-09T18:09:18.58Z",
+    "path": "$/DATA/COMMON/McMaster/3136N158_T-Slotted Framing.ipt",
+    "native_sha256": "ce73a6ba7f277e11af1148180533818511f42f59480ea717611bff958b050675"
+  },
+  "step": {
+    "sha256": "6964546580898bc5b2842c54ee3c4e5208fe210cbf3ad741275850aa60d42701",
+    "data_sha256": "3b6e5dc4c3b1fbf34bc16a360df8323b7e075ffba9f6d4e7f0cdcb57d51efcb8",
+    "bytes": 142884,
+    "protocol": "AP242",
+    "length_unit": "in",
+    "header_normalised": true,
+    "received_sha256": null
+  },
+  "export": {
+    "run": "2026-12-10-windows-enclosure-refresh-03",
+    "translator_result": "Successful"
+  },
+  "properties": {
+    "category": "",
+    "description": "",
+    "manufacturer": "",
+    "material": "Generic",
+    "part_number": "3136N158_T-Slotted Framing",
+    "stock_number": "",
+    "title": "Standard",
+    "vendor": "HHMI: JRC - JET"
+  },
+  "bom_structure_default": "Normal",
+  "native": {
+    "length_unit": "in",
+    "extent_mm": [114.3, 114.3, 6.35],
+    "volume_mm3": 43481.3363678808,
+    "bodies": {
+      "solid_bodies": 1,
+      "visible_solid_bodies": 1,
+      "surface_bodies": 1
+    },
+    "parameter_values": "value is in Inventor's database units (centimetre, radian); value_text is the same value in the parameter's own unit",
+    "parameters": [],
+    "holes": [],
+    "patterns": []
+  },
+  "materials": null
+}

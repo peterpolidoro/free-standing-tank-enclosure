@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "key": "47065t236-silver-corner-bracket",
+  "step": {
+    "sha256": "d655a94d2444fb5b5290ec3d9853fd6a48ae6f49c2f30ab8d2be9ebe1a9e7cfa",
+    "data_sha256": "879abaf472775f2addf233e17dc8f6a673dabd2af4ba72a7da81b658e8e5bb53"
+  },
+  "tool": {
+    "name": "FreeCAD",
+    "version": "1.1.3",
+    "kernel": "OpenCASCADE",
+    "kernel_version": "7.9.3",
+    "integration": {
+      "method": "adaptive",
+      "relative_tolerance": 1e-07,
+      "bindings": "OCP",
+      "bindings_version": "7.9.3.1"
+    }
+  },
+  "length_unit_declared": "in",
+  "valid": true,
+  "solids": 1,
+  "shells": 1,
+  "faces": 11,
+  "volume_mm3": 4333.010223198706,
+  "area_mm2": 2615.0860045198547,
+  "center_of_mass_mm": [7.798863652902681, 7.798863652871788, -6.296971308100374e-16],
+  "bounding_box_mm": {
+    "min": [-1.1279806566499212e-16, 0.0, -11.112499999999999],
+    "max": [25.4, 25.4, 11.112499999999999]
+  }
+}

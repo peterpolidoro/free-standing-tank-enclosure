@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "kind": "part",
+  "key": "tank-support-vertical",
+  "name": "TANK SUPPORT VERTICAL",
+  "model_state": "[Primary]",
+  "vault": {
+    "vault_id": "28",
+    "master_id": "999696",
+    "version_id": "999697",
+    "version_number": 1,
+    "revision": "0",
+    "lifecycle_state": "Work in Progress",
+    "checkin_date": "2026-12-10T14:36:04.067Z",
+    "path": "$/DATA/PROJECTS/_PROJECTS BY LAB/SCHULZE (LAB)/ENCLOSURE/TANK SUPPORT VERTICAL.ipt",
+    "native_sha256": "4165203ee1931cde0e829ef0a1e2df38c4205f4898d921daf892714b64b48c4a"
+  },
+  "step": {
+    "sha256": "6b8066fe60b38e773593311989f91924a9e4f36809ce580cbb40e96a6fecb71c",
+    "data_sha256": "9eba83ac566a5a597e4ed617c29dffe6514312e46986cf9cfdf9717e830a41bf",
+    "bytes": 339203,
+    "protocol": "AP242",
+    "length_unit": "in",
+    "header_normalised": true,
+    "received_sha256": null
+  },
+  "export": {
+    "run": "2026-12-10-windows-enclosure-refresh-03",
+    "translator_result": "Successful"
+  },
+  "properties": {
+    "category": "",
+    "description": "",
+    "manufacturer": "",
+    "material": "Generic",
+    "part_number": "TANK SUPPORT VERTICAL",
+    "stock_number": "",
+    "title": "Standard",
+    "vendor": "HHMI: JRC - JET"
+  },
+  "bom_structure_default": "Normal",
+  "native": {
+    "length_unit": "in",
+    "extent_mm": [25.4, 25.4, 127.00000000000001],
+    "volume_mm3": 37930.782240825894,
+    "bodies": {
+      "solid_bodies": 1,
+      "visible_solid_bodies": 1,
+      "surface_bodies": 1
+    },
+    "parameter_values": "value is in Inventor's database units (centimetre, radian); value_text is the same value in the parameter's own unit",
+    "parameters": [
+      {
+        "name": "d0",
+        "kind": "model",
+        "expression": "4 in",
+        "units": "in",
+        "value": 10.16,
+        "value_text": "4.000 in",
+        "comment": "",
+        "is_key": false,
+        "exposed_as_property": false
+      },
+      {
+        "name": "d1",
+        "kind": "model",
+        "expression": "0.00 rad",
+        "units": "rad",
+        "value": 0.0,
+        "value_text": "0.00 rad",
+        "comment": "",
+        "is_key": false,
+        "exposed_as_property": false
+      }
+    ],
+    "holes": [],
+    "patterns": []
+  },
+  "materials": null
+}
